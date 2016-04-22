@@ -38,7 +38,8 @@ Feel free to edit this page and add your own results.
 - Ziran - Passage to Nature
 
 # Not-working
-- Henry
-- Farlands
+- Henry (plays, but with a completely monochromatic red tint)
+- Farlands (launches but there is difficulty taking required pictures)
 - Invasion!
-- Pool Nation FX Lite (Displays on and tracks the HMD, but the the world is too small and this game changes views automatically so it does not play well at all).
+- Lost (plays, but with a completely monochromatic red tint)
+- Pool Nation FX Lite (plays but scale too small, automatic camera changes: does not play well).
