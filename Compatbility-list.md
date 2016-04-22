@@ -90,7 +90,6 @@ Lucid SpaceDream 1.04
 MatrixVR-64bit
 MineCoaster-pc
 MiningMikeDK2
-myfile.txt
 Mythos_of_the_World_Axis-pc
 Neos_The_Universe-pc
 OceanRift_v1.03_DK2
