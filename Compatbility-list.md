@@ -12,7 +12,6 @@ Feel free to edit this page and add your own results.
 - LOST: Use the "drag to injector" method
 - Lucky's Tale: with game-specific patch
 - Elevator_Horror
-- filenames.txt
 - Flying Aces VR
 - Go For Launch Mercury Alpha Demo 2
 - harvest-simulator-vr
@@ -25,7 +24,7 @@ Feel free to edit this page and add your own results.
 - SkyFighter
 - SlickVRPulseRelease
 - Star Wars Battle of Endor
-- TheNightCafe
+- TheNightCafe (don't walk through walls)
 - VR Karts
 - VR Ski Jump
 - 911 Experience
@@ -33,12 +32,13 @@ Feel free to edit this page and add your own results.
 - HalloweenCoaster_V1.8.0
 - Neruo-1.0.0
 - NewRetroArcade-4.0.0
-- SnowCoaster-pc
+- SnowCoaster
 - TheCaretaker-1.1
-- TimeMachineVR
+- TimeMachineVR (free demo version from WearVR).
 - Ziran - Passage to Nature
 
 # Not-working
 - Henry
 - Farlands
 - Invasion!
+- Pool Nation FX Lite (Displays on and tracks the HMD, but the the world is too small and this game changes views automatically so it does not play well at all).
