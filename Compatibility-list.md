@@ -13,13 +13,14 @@ Feel free to edit this page and add your own results.
 - Lucky's Tale
 - Technolust
 
-## Not-working
+## Partially working
+- Defense Grid 2 (freezes at random instances)
 - Invasion!
-- Pool Nation FX Lite (plays but scale too small, automatic camera changes: does not play well).
+- Pool Nation FX Lite (scale too small, automatic camera changes: does not play well).
 
 # Steam
 
-## Not-working
+## Partially working
 
 - Project Cars (Suffers from pop-in issues)
 
