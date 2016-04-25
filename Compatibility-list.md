@@ -8,7 +8,9 @@ Feel free to edit this page and add your own results.
 - Chronos
 - Dreamdeck
 - Farlands
+ - Use the executable located in `oculus-farlands\ww\Binaries\Win64`
 - Henry
+ - Use the executable located in `oculus-henry\Henry\Binaries\Win64`
 - LOST
 - Lucky's Tale
 - Technolust
@@ -16,19 +18,24 @@ Feel free to edit this page and add your own results.
 - Dreadhalls
 
 ## Partially working
-- Defense Grid 2 (freezes at random instances)
-- Pool Nation FX Lite (scale too small, automatic camera changes: does not play well).
+- Defense Grid 2
+ - Freezes at random instances
+- Pool Nation FX Lite
+ - Scale too small, automatic camera changes: does not play well.
 
 ## Unplayable
 - Invasion!
-- P.O.L.L.E.N. (rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21))
-- Oculus Video (requires OpenGL support, [issue #36](https://github.com/LibreVR/Revive/issues/36))
+- P.O.L.L.E.N.
+ - Rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21)
+- Oculus Video
+ - Requires OpenGL support, [issue #36](https://github.com/LibreVR/Revive/issues/36)
 
 # Steam
 
 ## Partially working
 
-- Project Cars (Suffers from pop-in issues)
+- Project Cars
+ - Suffers from pop-in issues
 
 # Standalone demos
 
