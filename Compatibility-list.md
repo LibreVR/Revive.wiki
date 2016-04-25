@@ -13,6 +13,7 @@ Feel free to edit this page and add your own results.
 - Lucky's Tale
 - Technolust
 - The Rose and I
+- Dreadhalls
 
 ## Partially working
 - Defense Grid 2 (freezes at random instances)
