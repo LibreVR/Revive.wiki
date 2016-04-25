@@ -5,7 +5,6 @@ Feel free to edit this page and add your own results.
 # Working
 
 - Henry (Now working perfectly as of version 0.4)
-- Lost (Now working perfectly as of version 0.4)
 - Affected v1.62
 - AIrborneVR19441.1
 - Battletank VR
