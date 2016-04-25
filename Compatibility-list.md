@@ -3,7 +3,7 @@ This is a community compatibility list, not an official list of supported games.
 Feel free to edit this page and add your own results.
 
 # Working
-
+- chronos 100% Working 0.4
 - Henry (Now working perfectly as of version 0.4)
 - Affected v1.62
 - AIrborneVR19441.1
