@@ -15,11 +15,11 @@ Feel free to edit this page and add your own results.
 
 ## Partially working
 - Defense Grid 2 (freezes at random instances)
-- Invasion!
-- P.O.L.L.E.N. (rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21))
 - Pool Nation FX Lite (scale too small, automatic camera changes: does not play well).
 
 ## Unplayable
+- Invasion!
+- P.O.L.L.E.N. (rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21))
 - Oculus Video (requires OpenGL support, [issue #36](https://github.com/LibreVR/Revive/issues/36))
 
 # Steam
