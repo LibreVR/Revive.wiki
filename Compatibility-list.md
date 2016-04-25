@@ -18,6 +18,9 @@ Feel free to edit this page and add your own results.
 - Invasion!
 - Pool Nation FX Lite (scale too small, automatic camera changes: does not play well).
 
+## Unplayable
+- Oculus Video (requires OpenGL support, issue #36)
+
 # Steam
 
 ## Partially working
