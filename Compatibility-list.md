@@ -39,6 +39,7 @@ Feel free to edit this page and add your own results.
 - SnowCoaster
 - TheCaretaker-1.1
 - TimeMachineVR (free demo version from WearVR).
+- Valiant - Alpha 1.7.2
 - Ziran - Passage to Nature
 
 # Not-working
