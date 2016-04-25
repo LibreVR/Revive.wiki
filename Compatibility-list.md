@@ -7,6 +7,7 @@ Feel free to edit this page and add your own results.
 ## Working
 - Chronos
 - Dreamdeck
+ - Use the executable located in `oculus-dreamdeck\WindowsNoEditor\Dreamdeck\Binaries\Win64`
 - Farlands
  - Use the executable located in `oculus-farlands\ww\Binaries\Win64`
 - Henry
