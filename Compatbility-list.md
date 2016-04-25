@@ -3,6 +3,9 @@ This is a community compatibility list, not an official list of supported games.
 Feel free to edit this page and add your own results.
 
 # Working
+
+- Henry (Now working perfectly as of version 0.4)
+- Lost (Now working perfectly as of version 0.4)
 - Affected v1.62
 - AIrborneVR19441.1
 - Battletank VR
@@ -38,10 +41,8 @@ Feel free to edit this page and add your own results.
 - Ziran - Passage to Nature
 
 # Not-working
-- Henry (plays, but with a completely monochromatic red tint)
 - Farlands (launches but there is difficulty taking required pictures)
 - Invasion!
-- Lost (plays, but with a completely monochromatic red tint)
 - Pool Nation FX Lite (plays but scale too small, automatic camera changes: does not play well).
 
 Sorry, Not about to put in two spaces at the end of each game. Maybe later I will find a way to format text:
