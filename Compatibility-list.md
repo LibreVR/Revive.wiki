@@ -23,6 +23,7 @@ Feel free to edit this page and add your own results.
 - Lollihop
 - Negotiator-pc
 - PushForEmor-Demo-0.1
+- Rexodus
 - Since They Left Chapter 0
 - SkyFighter
 - SlickVRPulseRelease
