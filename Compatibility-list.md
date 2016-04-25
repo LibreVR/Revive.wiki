@@ -19,7 +19,7 @@ Feel free to edit this page and add your own results.
 - Pool Nation FX Lite (scale too small, automatic camera changes: does not play well).
 
 ## Unplayable
-- Oculus Video (requires OpenGL support, issue #36)
+- Oculus Video (requires OpenGL support, [issue #36](https://github.com/LibreVR/Revive/issues/36))
 
 # Steam
 
