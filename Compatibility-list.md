@@ -12,6 +12,7 @@ Feel free to edit this page and add your own results.
 - LOST
 - Lucky's Tale
 - Technolust
+- The Rose and I
 
 ## Partially working
 - Defense Grid 2 (freezes at random instances)
