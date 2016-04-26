@@ -43,36 +43,5 @@ Feel free to edit this page and add your own results.
 
 ## Working
 
-- AIrborneVR19441.1
-- Arnswalde
-- Battletank VR
-- Castlecoaster
-- Deep_space_VR
-- Elevator_Horror
-- Flying Aces VR
-- Go For Launch Mercury Alpha Demo 2
-- harvest-simulator-vr
-- LA2097_v0.9.0 1.3 no music
-- Linear Crossing
-- Lollihop
-- Negotiator-pc
-- PushForEmor-Demo-0.1
-- Rexodus
-- Since They Left Chapter 0
-- SkyFighter
-- SlickVRPulseRelease
-- Star Wars Battle of Endor
-- TheNightCafe (don't walk through walls)
-- VR Karts
-- VR Ski Jump
-- 911 Experience
-- BoursinSensorium2
-- HalloweenCoaster_V1.8.0
-- Neruo-1.0.0
 - NewRetroArcade-4.0.0
  - Use the executable located in `NewRetroArcade\Binaries\Win64`
-- SnowCoaster
-- TheCaretaker-1.1
-- Valiant - Alpha 1.7.2
-- Ziran - Passage to Nature
-- TimeMachineVR (free demo version from WearVR).
