@@ -70,6 +70,7 @@ Feel free to edit this page and add your own results.
 - HalloweenCoaster_V1.8.0
 - Neruo-1.0.0
 - NewRetroArcade-4.0.0
+ - Use the executable located in `NewRetroArcade\Binaries\Win64`
 - SnowCoaster
 - TheCaretaker-1.1
 - Valiant - Alpha 1.7.2
