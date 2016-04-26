@@ -17,6 +17,7 @@ Feel free to edit this page and add your own results.
 - Technolust
 - The Rose and I
 - Dreadhalls
+- Pinball FX2 VR
 
 ## Partially working
 - Defense Grid 2
