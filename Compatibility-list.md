@@ -42,6 +42,9 @@ Feel free to edit this page and add your own results.
 
 # Standalone demos
 
+## Working
+- Visir 0.9
+
 ## Unplayable
 
 - NewRetroArcade-4.0.0
