@@ -5,6 +5,7 @@ Feel free to edit this page and add your own results.
 # Oculus Home 
 
 ## Working
+- BlazeRush
 - Chronos
 - Dreamdeck
  - Use the executable located in `oculus-dreamdeck\WindowsNoEditor\Dreamdeck\Binaries\Win64`
