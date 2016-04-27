@@ -41,7 +41,7 @@ Feel free to edit this page and add your own results.
 
 # Standalone demos
 
-## Working
+## Unplayable
 
 - NewRetroArcade-4.0.0
- - Use the executable located in `NewRetroArcade\Binaries\Win64`
+ - Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running.
