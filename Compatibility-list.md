@@ -32,6 +32,7 @@ Feel free to edit this page and add your own results.
  - Rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21)
 - Oculus Video
  - Requires OpenGL support, [issue #36](https://github.com/LibreVR/Revive/issues/36)
+- The Climb 
 
 # Steam
 
