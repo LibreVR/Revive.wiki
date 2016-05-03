@@ -6,6 +6,7 @@ Feel free to edit this page and add your own results.
 
 ## Working
 - BlazeRush
+- Boursin Sensorium Virtual Reality Experience
 - Chronos
 - Dreamdeck
  - Use the executable located in `oculus-dreamdeck\WindowsNoEditor\Dreamdeck\Binaries\Win64`
