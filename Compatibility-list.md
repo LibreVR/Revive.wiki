@@ -16,6 +16,7 @@ Feel free to edit this page and add your own results.
 - LOST
 - Lucky's Tale
 - Technolust
+- The Body VR
 - The Climb (reboot after installing the game)
 - The Rose and I
 - Dreadhalls
