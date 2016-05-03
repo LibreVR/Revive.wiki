@@ -19,7 +19,7 @@ Feel free to edit this page and add your own results.
 - Technolust
 - The Body VR
 - The Climb (reboot after installing the game)
-- The Rose and I
+- The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
 - Pinball FX2 VR
 
