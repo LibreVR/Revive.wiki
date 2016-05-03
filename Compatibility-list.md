@@ -52,4 +52,4 @@ Feel free to edit this page and add your own results.
 ## Unplayable
 
 - NewRetroArcade-4.0.0
- - Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running.
+ - Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale."
