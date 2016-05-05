@@ -18,7 +18,7 @@ Feel free to edit this page and add your own results.
 - Lucky's Tale
 - Technolust
 - The Body VR
-- The Climb (reboot after installing the game)
+- The Climb (reboot after installing the game). Don't change the ingame graphic options or it crashes!
 - The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
 - Pinball FX2 VR
