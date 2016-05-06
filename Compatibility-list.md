@@ -21,7 +21,7 @@ Feel free to edit this page and add your own results.
 - The Climb (reboot after installing the game). Don't change the ingame graphic options or it crashes!
 - The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
-- Pinball FX2 VR
+- Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
 
 ## Partially working
 - Defense Grid 2
