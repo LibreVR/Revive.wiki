@@ -48,6 +48,7 @@ Feel free to edit this page and add your own results.
 
 ## Working
 - Visir 0.9
+- War Thunder
 
 ## Unplayable
 
