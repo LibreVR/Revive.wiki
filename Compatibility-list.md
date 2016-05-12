@@ -22,6 +22,7 @@ Feel free to edit this page and add your own results.
 - The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
 - Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
+- VRIDEO
 
 ## Partially working
 - Defense Grid 2
