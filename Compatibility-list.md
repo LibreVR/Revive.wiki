@@ -5,8 +5,7 @@ Feel free to edit this page and add your own results.
 # Oculus Home 
 
 ## Working
-- VR KARTS
-- Use the executable located in `Oculus\Software\viewpoint-games-ltd-vr-karts`
+- VR KARTS - Use the executable located in `Oculus\Software\viewpoint-games-ltd-vr-karts`
 - BlazeRush
 - Boursin Sensorium Virtual Reality Experience
 - Chronos
