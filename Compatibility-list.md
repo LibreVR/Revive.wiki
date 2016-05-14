@@ -5,7 +5,6 @@ Feel free to edit this page and add your own results.
 # Oculus Home 
 
 ## Working
-- VR KARTS - Use the executable located in `Oculus\Software\viewpoint-games-ltd-vr-karts`(system Reboot required)
 - BlazeRush
 - Boursin Sensorium Virtual Reality Experience
 - Chronos
@@ -17,21 +16,28 @@ Feel free to edit this page and add your own results.
  - Use the executable located in `oculus-henry\Henry\Binaries\Win64`
 - LOST
 - Lucky's Tale
+- Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
 - Technolust
 - The Body VR
-- The Climb (reboot after installing the game). Don't change the ingame graphic options or it crashes!
+- The Climb 
+ - Don't change the ingame graphic options or it crashes!
 - The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
-- Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
+- VR KARTS
+ - Use the executable located in `Oculus\Software\viewpoint-games-ltd-vr-karts`
 - VRIDEO
 
 ## Partially working
 - Defense Grid 2
- - Freezes at random instances
+ - Freezes at random instances.
 - Pool Nation FX Lite
  - Scale too small, automatic camera changes: does not play well.
 
 ## Unplayable
+- ADR1FT
+ - Uses Denuvo anti-tamper technology.
+- EVE: Valkyrie
+ - Uses a launcher which conflicts with the ReviveInjector.
 - Invasion!
 - P.O.L.L.E.N.
  - Rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21)
