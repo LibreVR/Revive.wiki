@@ -64,6 +64,7 @@ OVRServiceLauncher -start
 ## Working
 - Visir 0.9
 - War Thunder
+ - Use the injector on `WarThunder\win64\aces.exe` and refuse to use the launcher.
 
 ## Unplayable
 
