@@ -57,7 +57,7 @@ OVRServiceLauncher -start
 ## Partially working
 
 - Project Cars
- - Suffers from pop-in issues
+ - Suffers from pop-in issues, use official HTC Vive support instead.
 
 # Standalone demos
 
