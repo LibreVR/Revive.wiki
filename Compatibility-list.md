@@ -20,7 +20,6 @@ OVRServiceLauncher -start
 - Farlands
 - Fly to Kuma
 - Henry
-- I Expect You to Die (use Revive AND follow directions here to update game: https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/)
 - LOST
 - Lucky's Tale
 - Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
@@ -37,6 +36,7 @@ OVRServiceLauncher -start
 ## Partially working
 - Defense Grid 2
  - Freezes at random instances.
+- I Expect You to Die (use Revive AND follow directions here to update game: https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/). This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).
 - Pool Nation FX Lite
  - Scale too small, automatic camera changes: does not play well.
 
