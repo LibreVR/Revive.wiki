@@ -20,6 +20,7 @@ OVRServiceLauncher -start
 - Farlands
 - Fly to Kuma
 - Henry
+- I Expect You to Die (use Revive AND follow directions here to update game: https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/)
 - LOST
 - Lucky's Tale
 - Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
