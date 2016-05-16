@@ -20,6 +20,7 @@ OVRServiceLauncher -start
 - Farlands
 - Fly to Kuma
 - Henry
+- Invasion!
 - LOST
 - Lucky's Tale
 - Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
@@ -47,7 +48,6 @@ OVRServiceLauncher -start
  - Doesn't output video/sound to headset [issue #65](https://github.com/LibreVR/Revive/issues/65)
 - EVE: Valkyrie
  - Uses a launcher which conflicts with the ReviveInjector.
-- Invasion!
 - P.O.L.L.E.N.
  - Rendering bug in right eye, [issue #21](https://github.com/LibreVR/Revive/issues/21)
 - Oculus Video
