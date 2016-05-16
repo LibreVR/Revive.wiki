@@ -27,6 +27,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 - The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
 - VR KARTS
+- VR TENNIS ONLINE 
 - VRIDEO
 
 ## Partially working
