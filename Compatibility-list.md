@@ -47,14 +47,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 - Oculus Video
  - Requires OpenGL support, [issue #36](https://github.com/LibreVR/Revive/issues/36)
 
-
-# Steam
-
-## Partially working
-
-- Project Cars
- - Suffers from pop-in issues, use official HTC Vive support instead.
-
 # Standalone demos
 
 ## Working
