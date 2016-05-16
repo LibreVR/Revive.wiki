@@ -4,12 +4,7 @@ Feel free to edit this page and add your own results.
 
 # Oculus Home
 
-Newly installed games will give you an `Entitlement check failed` or similar error until you reboot the Oculus Runtime Service, quickest way to do that is opening a command prompt and entering these commands:
-
-```
-OVRServiceLauncher -stop
-OVRServiceLauncher -start
-```
+Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus Runtime Service, quickest way to do that is through Oculus Home `Settings > Beta > Restart Oculus`.
 
 ## Working
 - BlazeRush
