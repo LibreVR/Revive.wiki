@@ -16,13 +16,10 @@ OVRServiceLauncher -start
 - Boursin Sensorium Virtual Reality Experience
 - Chronos
 - Dreamdeck
- - Use the executable located in `oculus-dreamdeck\WindowsNoEditor\Dreamdeck\Binaries\Win64`
 - Esper 2
 - Farlands
- - Use the executable located in `oculus-farlands\ww\Binaries\Win64`
 - Fly to Kuma
 - Henry
- - Use the executable located in `oculus-henry\Henry\Binaries\Win64`
 - LOST
 - Lucky's Tale
 - Pinball FX2 VR (please confirm working with comment in issue #72, it's not working for two of us)
@@ -34,7 +31,6 @@ OVRServiceLauncher -start
 - The Rose and I (though an HTC Vive version is available on Steam)
 - Dreadhalls
 - VR KARTS
- - Use the executable located in `Oculus\Software\viewpoint-games-ltd-vr-karts`
 - VRIDEO
 
 ## Partially working
