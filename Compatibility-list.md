@@ -47,7 +47,7 @@ OVRServiceLauncher -start
 - ADR1FT
  - Uses Denuvo anti-tamper technology.
 - AirMech: Command
- - Doesn't output video/sound to headset [issue #83](https://github.com/LibreVR/Revive/issues/83)
+ - Doesn't output video/sound to headset [issue #65](https://github.com/LibreVR/Revive/issues/65)
 - EVE: Valkyrie
  - Uses a launcher which conflicts with the ReviveInjector.
 - Invasion!
