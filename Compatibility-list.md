@@ -32,7 +32,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 ## Partially working
 - Defense Grid 2
  - Freezes at random instances.
-- I Expect You to Die (use Revive AND follow directions here to update game: https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/). This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).
 - Pool Nation FX Lite
  - Scale too small, automatic camera changes: does not play well.
 
@@ -62,6 +61,10 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 - Visir 0.9
 - War Thunder
  - Use the injector on `WarThunder\win64\aces.exe` and refuse to use the launcher.
+
+## Partially working
+- I Expect You to Die
+ - Use Revive AND follow directions [here to update game](https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/). This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).
 
 ## Unplayable
 
