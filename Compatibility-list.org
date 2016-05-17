@@ -14,7 +14,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Air Mech Command|Unplayable|Doesn't output video/sound to headset [[https://github.com/LibreVR/Revive/issues/65][issue #65]].|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
 |BlazeRush|Working||
-|Blocks Leap Motion|Working||
 |Boursin Sensorium Virtual Reality Experience|Working||
 |Chronos|Working||
 |Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|
