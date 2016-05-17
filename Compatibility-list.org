@@ -1,0 +1,58 @@
+This is a community compatibility list, not an official list of supported games. Your mileage may vary.
+
+Feel free to edit this page and add your own results.
+
+** Oculus Home
+
+#+BEGIN_QUOTE
+Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus Runtime Service, quickest way to do that is through Oculus Home `Settings > Beta > Restart Oculus`.
+#+END_QUOTE
+
+|Name|Status|Remarks|
+|----+------+-------|
+|ADR1FT|Unplayable|Uses Denuvo anti-tamper technology.|
+|Air Mech Command|Unplayable|Doesn't output video/sound to headset [[https://github.com/LibreVR/Revive/issues/65][issue #65]].|
+|Bazaar|Untested|HTC Vive Version Available on Steam Store|
+|BlazeRush|Working||
+|Boursin Sensorium Virtual Reality Experience|Working||
+|Chronos|Working||
+|Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|
+|Dead Secret|Untested||
+|Defense Grid 2|Partially working|Freezes at random instances|
+|Dreadhalls|Working||
+|Esper 2|Working||
+|Eve Valkyrie|Unplayable|Uses a launcher which conflicts with the ReviveInjector.|
+|Farlands|Working||
+|Fly to Kuma|Working||
+|Henry|Working||
+|Invasion!|Working||
+|Introduction to Virtual Reality|Working||
+|Jaunt VR|Untested|HTC Vive Version Available on Steam Store|
+|Lost|Working||
+|Lucky's Tale|Working||
+|Oculus Dreamdeck|Working||
+|Oculus Video|Unplayable|Requires OpenGL support, [[https://github.com/LibreVR/Revive/issues/36][issue #36]]|
+|P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|
+|Pinball FX2 VR|Working?|Please confirm working with comment in  [[https://github.com/LibreVR/Revive/issues/72][issue #72]], it's not working for two of us.|
+|Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|
+|Proton Pulse Plus|Untested|
+|Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|
+|Shufflepuck Cantina Deluxe|Untested||
+|Smashing the Battle|Working||
+|SwingStar|Untested||
+|Technolust|Working||
+|The Body VR|Working||
+|The Climb|Partially working|Don't change the ingame graphic options or it crashes!|
+|The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|
+|The Rose and I|Working|Though an HTC Vive version is available on Steam|
+|VR Karts|Working||
+|VR Tennis Online|Working||
+|VRIDEO|Working||
+
+** Standalone demos
+|Name|Status|Remarks|
+|----+------+-------|
+|I Expect You to Die|Partially Working|Use Revive AND follow directions [[https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/][here to update game]]. This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).|
+|NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale."|
+|Visir 0.9|Working||
+|War Thunder|Working|Use the injector on `WarThunder\win64\aces.exe` and refuse to use the launcher.|
