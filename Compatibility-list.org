@@ -11,6 +11,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Status|Remarks|
 |----+------+-------|
 |ADR1FT|Unplayable|Uses Denuvo anti-tamper technology.|
+|AltSpaceVR+Working+Injector x64 works|
 |Air Mech Command|Unplayable|Doesn't output video/sound to headset [[https://github.com/LibreVR/Revive/issues/65][issue #65]].|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
 |BlazeRush|Working||
