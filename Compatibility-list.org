@@ -36,7 +36,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|
 |Pinball FX2 VR|Working?|Please confirm working with comment in  [[https://github.com/LibreVR/Revive/issues/72][issue #72]], it's not working for two of us.|
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|
-|Proton Pulse Plus|Untested|
+|Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store||
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|
 |Shufflepuck Cantina Deluxe|Untested||
 |Smashing the Battle|Working||
