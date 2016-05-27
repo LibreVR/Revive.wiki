@@ -42,7 +42,7 @@ Feel free to edit this page and add your own results.
 |The Climb|Partially working|Don't change the ingame graphic options or it crashes!|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|
-|VR Karts|Working|HTC Vive Version Available on Steam Store||
+|VR Karts|Working|HTC Vive Version Available on Steam Store|
 |VR Tennis Online|Working||
 |VRIDEO|Working||
 
