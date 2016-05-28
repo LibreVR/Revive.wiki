@@ -39,7 +39,7 @@ Feel free to edit this page and add your own results.
 |SwingStar|Untested||
 |Technolust|Working||
 |The Body VR|Working||
-|The Climb|Partially working|Don't change the ingame graphic options or it crashes!|
+|The Climb|Unplayable|Uses Denuvo anti-tamper technology.|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|
