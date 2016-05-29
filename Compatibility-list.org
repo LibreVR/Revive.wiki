@@ -10,7 +10,7 @@ Feel free to edit this page and add your own results.
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
 |Air Mech Command|Untested||
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
-|BlazeRush|Working||
+|BlazeRush|Working|Press both thumbsticks to switch to seated mode|
 |Boursin Sensorium Virtual Reality Experience|Working||
 |Chronos|Working||
 |Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|
