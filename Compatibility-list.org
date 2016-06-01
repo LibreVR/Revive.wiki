@@ -53,5 +53,6 @@ Feel free to edit this page and add your own results.
 |Blocks_Leap Motion|Working|Use Revive injector in oculus 1.3 build folder on "Blocks.exe" executable|
 |I Expect You to Die|Partially Working|Use Revive AND follow directions [[https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/][here to update game]]. This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).|
 |NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale."|
+|Subnautica|Working||
 |Visir 0.9|Working||
 |War Thunder|Working|Use the injector on `WarThunder\win64\aces.exe` and refuse to use the launcher.|
