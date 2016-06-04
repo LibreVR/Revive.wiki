@@ -44,7 +44,8 @@ Feel free to edit this page and add your own results.
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|
 |VR Tennis Online|Working||
-|VRIDEO|Working||
+|VRIDEO|Working|HTC Vive Version Available on Steam Store|
+|Woofbert VR|Working||
 
 ** Standalone games
 |Name|Status|Remarks|
