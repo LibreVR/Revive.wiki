@@ -8,7 +8,7 @@ Feel free to edit this page and add your own results.
 |----+------+-------|
 |ADR1FT|Unplayable|Uses Denuvo anti-tamper technology.|
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
-|Air Mech Command|Untested||
+|AirMech: Command|Unplayable|Autentication error and doesn't output to Vive [[https://github.com/LibreVR/Revive/issues/135][Issue #135]]|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
 |BlazeRush|Working|Press both thumbsticks to switch to seated mode|
 |Boursin Sensorium Virtual Reality Experience|Working||
