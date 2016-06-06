@@ -17,6 +17,7 @@ Feel free to edit this page and add your own results.
 |Dead Secret|Untested||
 |Defense Grid 2|Partially working|Freezes at random instances|
 |Dreadhalls|Working||
+|Edge of Nowhere|Working|Uses Denuvo, works by [downgrading to the Oculus Runtime 1.3](https://www.reddit.com/r/Vive/comments/4kd08m/revive_compatible_oculus_runtime_132_is_still_on/)|
 |Esper 2|Working||
 |Eve Valkyrie|Unplayable|Uses a launcher which conflicts with the ReviveInjector.|
 |Farlands|Working||
@@ -39,7 +40,7 @@ Feel free to edit this page and add your own results.
 |SwingStar|Untested||
 |Technolust|Working||
 |The Body VR|Working||
-|The Climb|Unplayable|Uses Denuvo anti-tamper technology, may work by downgrading to the Oculus Runtime 1.3|
+|The Climb|Working|Uses Denuvo, works by [downgrading to the Oculus Runtime 1.3](https://www.reddit.com/r/Vive/comments/4kd08m/revive_compatible_oculus_runtime_132_is_still_on/)|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|
