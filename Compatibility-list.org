@@ -6,7 +6,7 @@ Feel free to edit this page and add your own results.
 
 |Name|Status|Remarks|
 |----+------+-------|
-|ADR1FT|Untested|Uses Denuvo, works by [[https://www.reddit.com/r/Vive/comments/4kd08m/revive_compatible_oculus_runtime_132_is_still_on/][downgrading to the Oculus Runtime 1.3]]|
+|ADR1FT|Working|Uses Denuvo, [[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version.]]|
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
 |AirMech: Command|Unplayable|Autentication error and doesn't output to Vive [[https://github.com/LibreVR/Revive/issues/135][Issue #135]]|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
