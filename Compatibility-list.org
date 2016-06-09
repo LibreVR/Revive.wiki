@@ -28,6 +28,7 @@ Feel free to edit this page and add your own results.
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|
 |Lost|Working||
 |Lucky's Tale|Working||
+|Oculus 360 Photos|Working||
 |Oculus Dreamdeck|Working||
 |Oculus Video|Working||
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|
