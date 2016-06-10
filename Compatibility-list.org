@@ -29,6 +29,7 @@ Feel free to edit this page and add your own results.
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|
 |Lost|Working||
 |Lucky's Tale|Working||
+|Ocean Rift|Working||
 |Oculus 360 Photos|Working||
 |Oculus Dreamdeck|Working||
 |Oculus Video|Working||
