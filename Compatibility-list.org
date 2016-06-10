@@ -25,6 +25,7 @@ Feel free to edit this page and add your own results.
 |Henry|Working||
 |Invasion!|Working||
 |Introduction to Virtual Reality|Working||
+|iOMoon|Working|Use Steam Patch|
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|
 |Lost|Working||
 |Lucky's Tale|Working||
