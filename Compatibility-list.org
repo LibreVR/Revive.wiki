@@ -23,6 +23,7 @@ Feel free to edit this page and add your own results.
 |Farlands|Working||
 |Fly to Kuma|Working||
 |Henry|Working||
+|Hitman GO: VR Edition|Working||
 |Invasion!|Working||
 |Introduction to Virtual Reality|Working||
 |iOMoon|Working|works with the Steam version - use patch, not injector.|
