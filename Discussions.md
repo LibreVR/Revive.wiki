@@ -1,1 +1,0 @@
-JGGORMAN: If you want to block Oculus from updating your runtime, check in the Windows Firewall. There are two groups that have the words "Oculus" and "core" in them. One is in inbound and the other is in Outbound. You can block the rules in these two groups.
