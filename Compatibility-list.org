@@ -38,7 +38,7 @@ Some games may not start due to the dashboard not properly detection their locat
 |Oculus Video|Working||
 |Please Don't Touch Anything|Working||
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|
-|Pinball FX2 VR|Unplayable|Sticks on initial loading screen [[https://github.com/LibreVR/Revive/issues/130][issue #130]]|
+|Pinball FX2 VR|Working||
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|
