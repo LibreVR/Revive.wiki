@@ -10,7 +10,7 @@ Some games may not start due to the dashboard not properly detection their locat
 |----+------+-------|
 |ADR1FT|Partially working|Uses Denuvo, [[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
-|AirMech: Command|Unplayable|Autentication error and doesn't output to Vive [[https://github.com/LibreVR/Revive/issues/135][Issue #135]]|
+|AirMech: Command|Working||
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
 |BlazeRush|Working|Press both thumbsticks to switch to seated mode|
 |Boursin Sensorium Virtual Reality Experience|Working||
@@ -21,7 +21,7 @@ Some games may not start due to the dashboard not properly detection their locat
 |Dreadhalls|Working||
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|
 |Esper 2|Working||
-|Eve Valkyrie|Unplayable|Uses a launcher which conflicts with the ReviveInjector.|
+|Eve Valkyrie|Working||
 |Farlands|Working||
 |Fly to Kuma|Working||
 |Henry|Working||
