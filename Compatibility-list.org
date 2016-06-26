@@ -47,7 +47,7 @@ Some games may not start due to the dashboard not properly detection their locat
 |SwingStar|Untested||
 |Technolust|Working||
 |The Body VR|Working||
-|The Climb|Working|Does not start through the dashboard, follow the instruction for "Standalone Games" instead.|
+|The Climb|Working||
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|
