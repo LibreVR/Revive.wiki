@@ -20,7 +20,7 @@ To reset Oculus Home so you can skip the first-time setup follow these steps:
 
 ## Clicking the game in the dashboard doesn't do anything.
 
-Some games may not start due to the dashboard not properly detecting their location. If a game doesn't start try following the instructions for [[https://github.com/LibreVR/Revive#standalone-games][Standalone Games]] instead.
+Some games may not start due to the dashboard not properly detecting their location. If a game doesn't start try following the instructions for [Standalone Games](https://github.com/LibreVR/Revive#standalone-games) instead.
 
 ## The Dashboard is empty.
 
