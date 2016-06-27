@@ -14,9 +14,9 @@ You should press Skip before entering the first-time setup or else you will get 
 
 To reset Oculus Home so you can skip the first-time setup follow these steps:
 
-1. Close Oculus Home.
+1. Uninstall Oculus Home.
 2. Delete the `%APPDATA\Oculus` folder.
-3. Start Oculus Home.
+3. Reinstall Oculus Home.
 
 ## Where can I find the Revive Dashboard?
 
