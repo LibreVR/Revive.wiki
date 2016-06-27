@@ -22,13 +22,13 @@ To reset Oculus Home so you can skip the first-time setup follow these steps:
 
 Some games may not start due to the dashboard not properly detecting their location. If a game doesn't start try following the instructions for [Standalone Games](https://github.com/LibreVR/Revive#standalone-games) instead.
 
-## Where can I find the dashboard?
+## Where can I find the Revive Dashboard?
 
 By putting on the headset and pressing the system button on the Vive controller. You should have multiple tab icons at the bottom, one of those will be the Revive dashboard.
 
 If the Revive dashboard icon is missing, go to the start menu on your desktop and look for the Revive Dashboard application.
 
-## The Dashboard is empty.
+## The Revive Dashboard is empty.
 
 No games were detected, you need to install games from Oculus Home. If this issue persists, you should try reinstalling Oculus Home.
 
