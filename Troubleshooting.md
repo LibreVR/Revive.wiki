@@ -8,7 +8,7 @@ If you keep the system button pressed on your Vive controller you should get a m
 
 For those games you should try pressing the Back button or both Thumbsticks on the Xbox controller to attempt a recenter. When a game triggers a recenter it will be detected by Revive as a seated experience. 
 
-## Can't skip first-time setup in Oculus Home
+## I can't skip the first-time setup in Oculus Home
 
 You should press Skip before entering the first-time setup or else you will get stuck.
 
