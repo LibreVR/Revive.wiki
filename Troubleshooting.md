@@ -34,4 +34,4 @@ No games were detected, you need to install games from Oculus Home. If this issu
 
 ## How can I use my Vive controllers as an Oculus Touch or Oculus Remote?
 
-Refer to the [controllers section](https://github.com/LibreVR/Revive#controls).
+Refer to the [controllers section](https://github.com/LibreVR/Revive#controls) of the ReadMe.
