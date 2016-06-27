@@ -18,9 +18,15 @@ To reset Oculus Home so you can skip the first-time setup follow these steps:
 2. Delete the `%APPDATA\Oculus` folder.
 3. Start Oculus Home.
 
-## Clicking the game in the dashboard doesn't do anything.
+## Clicking the game in the Dashboard doesn't do anything.
 
 Some games may not start due to the dashboard not properly detecting their location. If a game doesn't start try following the instructions for [Standalone Games](https://github.com/LibreVR/Revive#standalone-games) instead.
+
+## Where can I find the dashboard?
+
+By putting on the headset and pressing the system button on the Vive controller. You should have multiple tab icons at the bottom, one of those will be the Revive dashboard.
+
+If the Revive dashboard icon is missing, go to the start menu on your desktop and look for the Revive Dashboard application.
 
 ## The Dashboard is empty.
 
@@ -29,9 +35,3 @@ No games were detected, you need to install games from Oculus Home. If this issu
 ## How can I use my Vive controllers as an Oculus Touch or Oculus Remote?
 
 Refer to the [[https://github.com/LibreVR/Revive#controls][controllers section].
-
-## Where can I find the dashboard?
-
-By putting on the headset and pressing the system button on the Vive controller. You should have multiple tab icons at the bottom, one of those will be the Revive dashboard.
-
-If the Revive dashboard icon is missing, go to the start menu on your desktop and look for the Revive Dashboard application.
