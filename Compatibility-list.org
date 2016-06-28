@@ -10,7 +10,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 
 |Name|Status|Remarks|
 |----+------+-------|
-|ADR1FT|Partially working|[[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
+|ADR1FT|Partially working||
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
 |AirMech: Command|Partially Working|No sound. Press the back button to switch to seated mode.|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
