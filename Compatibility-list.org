@@ -58,12 +58,17 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |VRIDEO|Working|HTC Vive Version Available on Steam Store|
 |Woofbert VR|Working||
 
+** Steam games
+|Name|Status|Remarks|
+|----+------+-------|
+|ADR1FT|Partially working|[[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
+|Assetto Corsa|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]]|
+|Discovering Space 2|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]]|
+
 ** Standalone games
 |Name|Status|Remarks|
 |----+------+-------|
-|Assetto Corsa|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]]|
 |Blocks_Leap Motion|Working|Use Revive injector in oculus 1.3 build folder on "Blocks.exe" executable|
-|Discovering Space 2|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]]|
 |I Expect You to Die|Partially Working|Use Revive AND follow directions [[https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/][here to update game]]. This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).|
 |NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale."|
 |Subnautica|Working||
