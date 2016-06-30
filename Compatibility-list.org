@@ -21,7 +21,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dead Secret|Untested||
 |Defense Grid 2|Partially working|Freezes at random instances|
 |Dreadhalls|Working||
-|Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|
+|Edge of Nowhere|Working|Press the back button to switch to seated mode. Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|
 |Esper 2|Working||
 |EVE: Valkyrie|Working|Press the back button to switch to seated mode|
 |Farlands|Working||
