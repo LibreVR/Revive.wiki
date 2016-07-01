@@ -27,6 +27,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Farlands|Working||
 |Fly to Kuma|Working||
 |Henry|Working||
+|Herobound|Working|Uses an older Unity plugin, see issue #177.|
 |Hitman GO: VR Edition|Working||
 |Invasion!|Working||
 |Introduction to Virtual Reality|Working||
