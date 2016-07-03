@@ -12,7 +12,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |----+------+-------|
 |ADR1FT|Partially working||
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
-|AirMech: Command|Partially Working|Press the back button to switch to seated mode.|
+|AirMech: Command|Working|Press the back button to switch to seated mode.|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
 |BlazeRush|Working|Press both thumbsticks to switch to seated mode|
 |Boursin Sensorium Virtual Reality Experience|Working||
