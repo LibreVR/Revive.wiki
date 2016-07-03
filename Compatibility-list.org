@@ -11,6 +11,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Status|Remarks|
 |----+------+-------|
 |ADR1FT|Partially working||
+|Adventure Time: Magic Man's Head Games|Working||
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
 |AirMech: Command|Working|Press the back button to switch to seated mode.|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
