@@ -27,7 +27,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Farlands|Working||
 |Fly to Kuma|Working||
 |Henry|Working||
-|Herobound|Working|Uses an older Unity plugin, see [[https://github.com/LibreVR/Revive/issues/177][issue #177]].|
+|Herobound|Partially working|Uses an older Unity plugin, see [[https://github.com/LibreVR/Revive/issues/177][issue #177]].|
 |Hitman GO: VR Edition|Working||
 |Invasion!|Working||
 |Introduction to Virtual Reality|Working||
@@ -45,6 +45,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|
+|Showdown|Working||
 |Shufflepuck Cantina Deluxe|Working||
 |Smashing the Battle|Working||
 |SwingStar|Untested||
