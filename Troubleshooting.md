@@ -26,7 +26,7 @@ To reset Oculus Home so you can skip the first-time setup follow these steps:
 
 By putting on the headset and pressing the system button on the Vive controller. You should have multiple tab icons at the bottom, one of those will be the Revive dashboard.
 
-If the Revive dashboard icon is missing, go to the start menu on your desktop and look for the Revive Dashboard application.
+If the Revive dashboard icon is missing, go to the start menu on your desktop and look for the Revive Dashboard application. If you still can't get it to work go to the SteamVR Settings in your status monitor and in the Applications tab make sure the Revive Dashboard is checked.
 
 ## Clicking the game in the Revive Dashboard doesn't do anything
 
