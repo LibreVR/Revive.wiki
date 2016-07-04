@@ -17,7 +17,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|
 |BlazeRush|Working|Press both thumbsticks to switch to seated mode|
 |Boursin Sensorium Virtual Reality Experience|Working||
-|Chronos|Working||
+|Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|
 |Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|
 |Dead Secret|Untested||
 |Defense Grid 2|Partially working|Freezes at random instances|
