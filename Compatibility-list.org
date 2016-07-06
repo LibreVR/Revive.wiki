@@ -67,7 +67,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |ADR1FT|Partially working|[[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
 |Assetto Corsa|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]], more [[https://www.reddit.com/r/Vive/comments/4r9vcx/psa_assetto_corsa_with_revive_updated_install/][detailed instructions are available here]].|
 |Discovering Space 2|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]]|
-|Subnautica|Partially working|[[https://github.com/LibreVR/Revive/issues/37#issuecomment-228647257][Use the Experimental build]]. Does not use Steam DRM, [[https://github.com/LibreVR/Revive#standalone-games][works with the ReviveInjector]].|
+|Subnautica|Partially working|Has issues with the pause menu and saving, [[https://github.com/LibreVR/Revive/issues/37#issuecomment-228647257][use the Experimental build]]. Does not use Steam DRM, [[https://github.com/LibreVR/Revive#standalone-games][works with the ReviveInjector]].|
 
 ** Standalone games
 |Name|Status|Remarks|
