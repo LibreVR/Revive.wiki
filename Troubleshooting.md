@@ -2,10 +2,6 @@
 
 Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus service, quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`.
 
-## I'm getting an error saying "Failed to terminate 'vrcompositor.exe'"
-
-This happens when you start the Revive Dashboard before starting SteamVR. Go to your task manager and kill all instances of `ReviveOverlay.exe` or just reboot your PC. Next time, start SteamVR and check if the Revive Tab is present. If it is not then start the Revive Dashboard from the start menu *while keeping SteamVR running*.
-
 ## My position in the game is incorrect
 
 If you keep the system button pressed on your Vive controller you should get a menu that allows you to reset your seated position. If this option is not present, then the game has not been detected as a seated experience.
