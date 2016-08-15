@@ -8,58 +8,58 @@ Some games may not start due to the dashboard not properly detecting their locat
 
 Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus service, quickest way to do that is through Oculus Home `Settings > Beta > Restart Oculus`.
 
-|Name|Status|Remarks|
-|----+------+-------|
-|ADR1FT|Partially working||
-|Adventure Time: Magic Man's Head Games|Working||
-|AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|
-|AirMech: Command|Working|Press the back button to switch to seated mode.|
-|Bazaar|Untested|HTC Vive Version Available on Steam Store|
-|BlazeRush|Working|Press both thumbsticks to switch to seated mode|
+|Name|Status|Remarks|Price|
+|----+------+-------|-----|
+|ADR1FT|Partially working||€19.99|
+|Adventure Time: Magic Man's Head Games|Working||€4.99|
+|AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|€19.99|
+|AirMech: Command|Working|Press the back button to switch to seated mode.|€39.99|
+|Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99|
+|BlazeRush|Working|Press both thumbsticks to switch to seated mode|€9.99|
 |Boursin Sensorium Virtual Reality Experience|Working||
-|Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|
-|Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|
-|Dead Secret|Untested||
-|Defense Grid 2|Partially working|Freezes at random instances|
-|Dreadhalls|Working||
-|Edge of Nowhere|Working|Press the back button to switch to seated mode. Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|
-|Esper 2|Working||
-|EVE: Valkyrie|Working|Press the back button to switch to seated mode|
-|Farlands|Working||
-|Fly to Kuma|Working||
-|Henry|Working||
-|Herobound|Partially working|Uses an older Unity plugin, see [[https://github.com/LibreVR/Revive/issues/177][issue #177]].|
-|Hitman GO: VR Edition|Working||
-|Invasion!|Working||
-|Introduction to Virtual Reality|Working||
-|iOMoon|Working|works with the Steam version - use patch, not injector.|
-|Jaunt VR|Untested|HTC Vive Version Available on Steam Store|
-|Lost|Working||
-|Lucky's Tale|Working||
-|Ocean Rift|Working||
-|Oculus 360 Photos|Working||
-|Oculus Dreamdeck|Working||
-|Oculus Video|Working||
-|Please Don't Touch Anything|Working||
-|P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|
-|Pinball FX2 VR|Working||
-|Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|
-|Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|
-|Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|
-|Showdown|Working||
-|Shufflepuck Cantina Deluxe|Working||
-|Smashing the Battle|Working||
-|SwingStar|Untested||
-|Technolust|Working||
-|The Body VR|Working||
-|The Climb|Working||
-|The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|
-|The Rose and I|Working|Though an HTC Vive version is available on Steam|
-|VR Karts|Working|HTC Vive Version Available on Steam Store|
-|VR Tennis Online|Working||
-|vTime|Working||
-|VRIDEO|Working|HTC Vive Version Available on Steam Store|
-|Woofbert VR|Working||
+|Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
+|Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|€9.99|
+|Dead Secret|Untested||€14.99|
+|Defense Grid 2|Partially working|Freezes at random instances|€29.99|
+|Dreadhalls|Working||€9.99|
+|Edge of Nowhere|Working|Press the back button to switch to seated mode. Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
+|Esper 2|Working||€9.99|
+|EVE: Valkyrie|Working|Press the back button to switch to seated mode|€59.99|
+|Farlands|Working||Free|
+|Fly to Kuma|Working||€14.99|
+|Henry|Working||Free|
+|Herobound|Partially working|Uses an older Unity plugin, see [[https://github.com/LibreVR/Revive/issues/177][issue #177]].|€9.99|
+|Hitman GO: VR Edition|Working||€9.99|
+|Invasion!|Working||Free|
+|Introduction to Virtual Reality|Working||Free|
+|iOMoon|Working|works with the Steam version - use patch, not injector.|€14.99|
+|Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free|
+|Lost|Working||Free|
+|Lucky's Tale|Working||Free|
+|Ocean Rift|Working||€9.99|
+|Oculus 360 Photos|Working||Free|
+|Oculus Dreamdeck|Working||Free|
+|Oculus Video|Working||Free|
+|Please Don't Touch Anything|Working||€14.99|
+|P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]||
+|Pinball FX2 VR|Working||€14.99|
+|Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.||
+|Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99|
+|Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99|
+|Showdown|Working||Free|
+|Shufflepuck Cantina Deluxe|Working||€9.99|
+|Smashing the Battle|Working||€19.99|
+|SwingStar|Untested||€4.99|
+|Technolust|Working||€19.99|
+|The Body VR|Working||Free|
+|The Climb|Working||€49.99|
+|The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free|
+|The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
+|VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99|
+|VR Tennis Online|Working||€24.99|
+|vTime|Working||Free|
+|VRIDEO|Working|HTC Vive Version Available on Steam Store|Free|
+|Woofbert VR|Working||Free|
 
 ** Steam games
 |Name|Status|Remarks|
