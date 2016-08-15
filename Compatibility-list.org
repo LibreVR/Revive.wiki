@@ -16,7 +16,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |AirMech: Command|Working|Press the back button to switch to seated mode.|€39.99|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99|
 |BlazeRush|Working|Press both thumbsticks to switch to seated mode|€9.99|
-|Boursin Sensorium Virtual Reality Experience|Working||
+|Boursin Sensorium Virtual Reality Experience|Working||?|
 |Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
 |Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|€9.99|
 |Dead Secret|Untested||€14.99|
