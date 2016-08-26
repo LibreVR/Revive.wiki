@@ -43,7 +43,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Oculus Video|Working||Free|
 |Please Don't Touch Anything|Working||€14.99|
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]||
-|Pinball FX2 VR|Working - new tables cannot be purchased in game||€14.99|
+|Pinball FX2 VR|Working|New tables cannot be purchased in game|€14.99|
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.||
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99|
