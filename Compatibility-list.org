@@ -20,7 +20,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
 |Damaged Core|Partially Working|Left trigger for your sights causes the screen to scramble|$29.99| 
 |Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|€9.99|
-|Dead Secret|Avaliable in steam|€14.99|
+|Dead Secret|Available in steam|€14.99|
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
 |Dreadhalls|Working||€9.99|
 |Edge of Nowhere|Working|Press the back button to switch to seated mode. Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
