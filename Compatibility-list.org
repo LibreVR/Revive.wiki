@@ -13,9 +13,9 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |ADR1FT|Partially working||€19.99|
 |Adventure Time: Magic Man's Head Games|Working||€4.99|
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|€19.99|
-|AirMech: Command|Working|Press the back button to switch to seated mode.|€39.99|
+|AirMech: Command|Working||€39.99|
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99|
-|BlazeRush|Working|Press both thumbsticks to switch to seated mode|€9.99|
+|BlazeRush|Working||€9.99|
 |Boursin Sensorium Virtual Reality Experience|Working||?|
 |Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
 |Damaged Core|Partially Working|Left trigger for your sights causes the screen to scramble|$29.99| 
@@ -23,9 +23,9 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dead Secret|Available in steam||€14.99|
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
 |Dreadhalls|Working||€9.99|
-|Edge of Nowhere|Working|Press the back button to switch to seated mode. Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
+|Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
 |Esper 2|Working||€9.99|
-|EVE: Valkyrie|Working|Press the back button to switch to seated mode|€59.99|
+|EVE: Valkyrie|Working||€59.99|
 |Farlands|Working||Free|
 |Fly to Kuma|Working||€14.99|
 |Henry|Working||Free|
