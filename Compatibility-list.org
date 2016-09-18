@@ -77,6 +77,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Blocks_Leap Motion|Working|Use Revive injector in oculus 1.3 build folder on "Blocks.exe" executable|
 |I Expect You to Die|Partially Working|Use Revive AND follow directions [[https://www.reddit.com/r/oculus/comments/4h45kj/how_to_run_sdk_08_unity_games_on_sdk_13_without_a/][here to update game]]. This procedure replaces the OVR plugin in the data folder. After launching, look at first button dead center and place mouse cursor in same spot before clicking (mouse/gaze sync may need this occasional alignment).|
 |NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale."|
-|Red Bull Air Race The Game|Working|Tested with Revive injector_x64|
-|Visir 0.9|Working||
+|Red Bull Air Race The Game|NOT Working|Tested with Revive injector_x64|
+|Visir 0.9|Working|Oculus Rift DK2 games are not supported.|
 |War Thunder|Working|Now Compatible with the HTC Vive  [[https://www.reddit.com/r/Vive/comments/4ndsw3/psa_how_to_launch_war_thunder_on_vive/][- please follow these instructions]]|
