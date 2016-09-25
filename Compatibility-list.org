@@ -22,6 +22,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|€9.99|
 |Dead Secret|Available in steam||€14.99|
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
+|Dragon Front|Working|||
 |Dreadhalls|Working||€9.99|
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
 |Esper 2|Working||€9.99|
@@ -29,7 +30,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Farlands|Working||Free|
 |Fly to Kuma|Working||€14.99|
 |Henry|Working||Free|
-|Herobound|Partially working|Uses an older Unity plugin, see [[https://github.com/LibreVR/Revive/issues/177][issue #177]].|€9.99|
+|Herobound|Working||€9.99|
 |Hitman GO: VR Edition|Working||€9.99|
 |Invasion!|Working||Free|
 |Introduction to Virtual Reality|Working||Free|
