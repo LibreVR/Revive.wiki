@@ -19,7 +19,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Boursin Sensorium Virtual Reality Experience|Working||?|
 |Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
 |Damaged Core|Working||$29.99| 
-|Darknet|Working?|[[https://github.com/LibreVR/Revive/issues/20][Issue #20]]|€9.99|
+|Darknet|Working||€9.99|
 |Dead Secret|Available in steam||€14.99|
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
 |Dragon Front|Working|||
