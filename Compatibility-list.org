@@ -28,6 +28,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Esper 2|Working||€9.99|
 |EVE: Valkyrie|Working||€59.99|
 |Farlands|Working||Free|
+|Feral Rites|Working||€9.99|
 |Fly to Kuma|Working||€14.99|
 |Henry|Working||Free|
 |Herobound|Working||€9.99|
