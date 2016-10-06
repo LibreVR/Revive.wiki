@@ -10,7 +10,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 
 |Name|Status|Remarks|Price|
 |----+------+-------|-----|
-|ADR1FT|Partially working|HTC Vive edition available|€19.99|
+|ADR1FT|Partially working|HTC Vive version available on Steam Store|€19.99|
 |Adventure Time: Magic Man's Head Games|Working||€4.99|
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|€19.99|
 |AirMech: Command|Working||€39.99|
