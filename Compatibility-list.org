@@ -26,7 +26,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dreadhalls|Working||€9.99|
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
 |Esper 2|Working||€9.99|
-|EVE: Valkyrie|NOT Working|Was broken by patch on 07/10/16 [[https://github.com/LibreVR/Revive/issues/278][See issue #278]]|€59.99|
+|EVE: Valkyrie|NOT Working|Was broken by patch on 07/10/16. See [[https://github.com/LibreVR/Revive/issues/278][issue #278]]|€59.99|
 |Farlands|Working||Free|
 |Feral Rites|Working||€29.99|
 |Fly to Kuma|Working||€14.99|
