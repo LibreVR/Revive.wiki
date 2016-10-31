@@ -42,6 +42,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Lost|Working||Free|
 |Lucky's Tale|Working||Free|
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free|
+|Obduction (Steam)|Working|SteamVR Beta (Async Reprojection) and Revive 1.0|$29.99|
 |Ocean Rift|Working||€9.99|
 |Oculus 360 Photos|Unplayable||Free|
 |Oculus Dreamdeck|Working||Free|
