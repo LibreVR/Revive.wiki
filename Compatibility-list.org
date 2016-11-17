@@ -28,7 +28,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Eagle Flight|Unplayable|Must be launched from Oculus Home to activate, issues with Uplay launcher|$39.99|
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
 |Esper 2|Working||€9.99|
-|EVE: Valkyrie|Working||€59.99|
+|EVE: Valkyrie|Not Working|See [[https://github.com/LibreVR/Revive/issues/307][issue #307]]|€59.99|
 |Farlands|Working||Free|
 |Feral Rites|Working||€29.99|
 |Fly to Kuma|Working||€14.99|
