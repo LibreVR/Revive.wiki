@@ -72,7 +72,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
 |The Unspoken|Untested||$29.99|Yes|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99|
-|VR Sports Challenge|Untested||$29.99|Yes|
+|VR Sports Challenge|Working||$29.99|Yes|
 |VR Tennis Online|Working||€24.99|
 |vTime|Working||Free|
 |VRIDEO|Working|HTC Vive Version Available on Steam Store|Free|
