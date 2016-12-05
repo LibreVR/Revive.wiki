@@ -39,7 +39,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Henry|Working||Free|
 |Herobound|Working||€9.99|
 |Hitman GO: VR Edition|Working||€9.99|
-|I expect you to die|Unplayable|Only black screen|$24.99|Yes|
+|I expect you to die|Playable||$24.99|Yes|
 |Invasion!|Working||Free|
 |Introduction to Virtual Reality|Working||Free|
 |iOMoon|Working|works with the Steam version - use patch, not injector.|€14.99|
