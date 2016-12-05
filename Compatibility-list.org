@@ -8,8 +8,9 @@ Some games may not start due to the dashboard not properly detecting their locat
 
 Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus service, quickest way to do that is through Oculus Home `Settings > Beta > Restart Oculus`.
 
-|Name|Status|Remarks|Price|
-|----+------+-------|-----|
+|Name|Status|Remarks|Price|Touch|
+|----+------+-------|-----|-----|
+|2KVR Experience|Untested||$14.99|Yes|
 |ADR1FT|Partially working|HTC Vive version available on Steam Store|€19.99|
 |Adventure Time: Magic Man's Head Games|Working||€4.99|
 |AltSpaceVR |Working |Injector x64 works (though a Vive version is available)|€19.99|
@@ -18,15 +19,18 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99|
 |BlazeRush|Working||€9.99|
 |Boursin Sensorium Virtual Reality Experience|Working||?|
+|Bullet Train|Untested||Free|Yes|
 |Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
 |Damaged Core|Working||$29.99| 
 |Darknet|Working||€9.99|
+|Dead and Buried|Untested||$39.99|Yes|
 |Dead Secret|Available in steam||€14.99|
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
 |Dragon Front|Working|||
 |Dreadhalls|Working||€9.99|
 |Eagle Flight|Unplayable|Must be launched from Oculus Home to activate, issues with Uplay launcher|$39.99|
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
+|Enigma Sphere|Untested||$19.99|Yes|
 |Esper 2|Working||€9.99|
 |EVE: Valkyrie|Working|Now available on steam|€59.99|
 |Farlands|Working||Free|
@@ -35,12 +39,14 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Henry|Working||Free|
 |Herobound|Working||€9.99|
 |Hitman GO: VR Edition|Working||€9.99|
+|I expect you to die|Unplayable|Only black screen|$24.99|Yes|
 |Invasion!|Working||Free|
 |Introduction to Virtual Reality|Working||Free|
 |iOMoon|Working|works with the Steam version - use patch, not injector.|€14.99|
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free|
 |Lost|Working||Free|
 |Lucky's Tale|Working||Free|
+|Medium|Unplayable|Error while launching medium from revive in Steam|$29.99|Yes|
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free|
 |Ocean Rift|Working||€9.99|
 |Oculus 360 Photos|Unplayable||Free|
@@ -51,21 +57,27 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Pinball FX2 VR|Working|New tables cannot be purchased in game|€14.99|
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.||
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99|
+|Quill beta|Untested||$29.99|Yes|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99|
+|Ripcoil|Untested||$9.99|Yes|
 |Showdown|Working||Free|
 |Shufflepuck Cantina Deluxe|Working||€9.99|
 |Smashing the Battle|Working||€19.99|
+|Superhot VR|Untested||$24.99|Yes|
 |SwingStar|Untested||€4.99|
 |Technolust|Working||€19.99|
 |The Body VR|Working||Free|
 |The Climb|Working||€49.99|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
+|The Unspoken|Untested||$29.99|Yes|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99|
+|VR Sports Challenge|Untested||$29.99|Yes|
 |VR Tennis Online|Working||€24.99|
 |vTime|Working||Free|
 |VRIDEO|Working|HTC Vive Version Available on Steam Store|Free|
 |Woofbert VR|Working||Free|
+|ZR Zombie Riot|Untested||$19.99|Yes|
 
 ** Steam games
 |Name|Status|Remarks|
