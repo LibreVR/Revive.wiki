@@ -19,7 +19,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99|
 |BlazeRush|Working||€9.99|
 |Boursin Sensorium Virtual Reality Experience|Working||?|
-|Bullet Train|Untested||Free|Yes|
+|Bullet Train|Unplayable|Failed to open descriptor file|Free|Yes|
 |Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
 |Damaged Core|Working||$29.99| 
 |Darknet|Working||€9.99|
