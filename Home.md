@@ -23,3 +23,17 @@ After selecting the main executable the game will be injected into and show up o
 Oculus games that are distributed through Steam can't be injected into. For these games you can right-click the Revive tray icon and select `Patch...`. This will open a file dialog that allows you to navigate to the main executable of the game you want to play.
 
 After selecting the main executable the two DLLs will be copied to the folder that will ensure the game always loads Revive when started through Steam.
+
+# Controls
+
+## Xbox Controller
+
+Some games are designed around the Xbox controller and will not function without an XInput-compatible controller. The controls are self-explanatory.
+
+## Touch Controllers
+
+Your Vive controllers will be used to emulate the Oculus Touch. The mapping is designed to be as intuitive as possible, if you want to learn how to use it you can launch the Oculus Touch Basics tutorial from the dashboard.
+
+## Oculus Remote
+
+Some games have support for the Oculus Remote instead of the Oculus Touch. If so, you can turn off one of your Vive controllers and use the remaining one as the Oculus Remote. The remote maps the touchpad as a DPad with an `Enter` button in the middle, just like the Oculus Remote. The Application Menu serves as the `Back` button.
