@@ -64,7 +64,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Showdown|Working||Free|
 |Shufflepuck Cantina Deluxe|Working||€9.99|
 |Smashing the Battle|Working||€19.99|
-|Superhot VR|Untested||$24.99|Yes|
+|Superhot VR|Partially Working|Crashes after the first level|$24.99|Yes|
 |SwingStar|Untested||€4.99|
 |Technolust|Working||€19.99|
 |The Body VR|Working||Free|
