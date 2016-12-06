@@ -35,6 +35,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |EVE: Valkyrie|Working|Now available on steam|€59.99|
 |Farlands|Working||Free|
 |Feral Rites|Working||€29.99|
+|First Contact|Working|The demo/tutorial for Touch)|Free|Yes|
 |Fly to Kuma|Working||€14.99|
 |Henry|Working||Free|
 |Herobound|Working||€9.99|
@@ -51,6 +52,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Ocean Rift|Working||€9.99|
 |Oculus 360 Photos|Unplayable||Free|
 |Oculus Dreamdeck|Working||Free|
+|Oculus Touch Basics|Working||Free|Yes|
 |Oculus Video|Unplayable||Free|
 |Please Don't Touch Anything|Working||€14.99|
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]||
