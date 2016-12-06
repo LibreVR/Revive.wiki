@@ -51,6 +51,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free|
 |Ocean Rift|Working||€9.99|
 |Oculus 360 Photos|Unplayable||Free|
+|Oculus Avatars|Working||Free|Yes|
 |Oculus Dreamdeck|Working||Free|
 |Oculus Touch Basics|Working||Free|Yes|
 |Oculus Video|Unplayable||Free|
@@ -74,6 +75,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
 |The Unspoken|Untested||$29.99|Yes|
+|Toybox|Partially Working|Issues successfully grabbing objects ?|Free|Yes|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99|
 |VR Sports Challenge|Working||$29.99|Yes|
 |VR Tennis Online|Working||€24.99|
