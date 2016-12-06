@@ -88,7 +88,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Status|Remarks|
 |----+------+-------|
 |ADR1FT|Partially working|[[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
-|Assetto Corsa|Working|[[https://github.com/LibreVR/Revive#steam-games][Follow the RevivePatch instructions]], more [[https://www.reddit.com/r/Vive/comments/4r9vcx/psa_assetto_corsa_with_revive_updated_install/][detailed instructions are available here]].|
+|Assetto Corsa|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the RevivePatch instructions]].|
 |Dirt Rally|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]].|
 |Discovering Space 2|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]]|
 |Obduction|Working|SteamVR Beta (Async Reprojection) and Revive 1.0 Preview [[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]] and add -vr launch option to Steam game properties.|
