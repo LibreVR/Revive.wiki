@@ -47,7 +47,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free|
 |Lost|Working||Free|
 |Lucky's Tale|Working||Free|
-|Medium|Unplayable|Error while launching medium from revive in Steam|$29.99|Yes|
+|Medium|Working||$29.99|Yes|
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free|
 |Ocean Rift|Working||€9.99|
 |Oculus 360 Photos|Unplayable||Free|
@@ -60,7 +60,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.||
 |Pro Fishing Challenge VR|Working||Free|Yes|
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99|
-|Quill beta|Untested||$29.99|Yes|
+|Quill beta|Working||$29.99|Yes|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99|
 |Ripcoil|Working||$9.99|Yes|
 |Showdown|Working||Free|
