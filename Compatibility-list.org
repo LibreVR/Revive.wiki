@@ -75,7 +75,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Climb|Working||€49.99|Yes|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
-|The Unspoken|Untested||$29.99|Yes|
+|The Unspoken|Working||$29.99|Yes|
 |Toybox|Partially Working|Issues successfully grabbing objects ?|Free|Yes|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99|
 |VR Sports Challenge|Working||$29.99|Yes|
