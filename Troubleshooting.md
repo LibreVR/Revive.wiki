@@ -1,6 +1,8 @@
 ## I'm getting an "Entitlement Error" or "Oculus Rift Not Found"
 
-Newly installed games will give you an `Entitlement check failed` or `Oculus Rift not found` error until you reboot the Oculus service, quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`. If it still fails, try rebooting your computer.
+Newly installed games will give you an `Entitlement check failed` or `Oculus Rift not found` error until you reboot the Oculus service.
+
+The quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`. If it still fails, try rebooting your computer.
 
 ## My position in the game is incorrect
 
