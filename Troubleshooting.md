@@ -1,4 +1,4 @@
-## I'm getting an Entitlement Error
+## I'm getting an "Entitlement" or "Oculus Rift Not Found" Error
 
 Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus service, quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`.
 
