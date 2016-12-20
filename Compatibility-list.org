@@ -29,7 +29,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
 |Dragon Front|Partially working|Launches but Matchmaking not working||
 |Dreadhalls|Working||€9.99|
-|Eagle Flight|Unplayable|Must be launched from Oculus Home to activate, issues with Uplay launcher|$39.99|
+|Eagle Flight|Available in steam|$39.99|
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
 |Enigma Sphere|Untested||$19.99|Yes|
 |Esper 2|Working||€9.99|
