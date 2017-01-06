@@ -34,4 +34,4 @@ No games were detected, you need to install games from Oculus Home. If this issu
 
 ## How can I use my Vive controllers as an Oculus Touch or Oculus Remote?
 
-Refer to the [controllers section](https://github.com/LibreVR/Revive#controls) of the ReadMe.
+This is automatically detected based on the amount of Vive controllers connected. If you have two Vive controllers connected they will function as Oculus Touch controllers. If you have only one controller connected it will function as an Oculus Remote. You can turn controllers off by keeping the system button, which should show a menu that allows you to turn off the controller.
