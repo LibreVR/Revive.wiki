@@ -10,7 +10,7 @@ If you keep the system button pressed on your Vive controller you should get a m
 
 ## I can't skip the first-time setup in Oculus Home
 
-You should press Skip before entering the first-time setup or else you will get stuck.
+You should press Skip at the third step of the first-time setup. If you don't you might get stuck in the setup.
 
 To reset Oculus Home so you can skip the first-time setup follow these steps:
 
