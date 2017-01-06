@@ -8,8 +8,6 @@ The quickest way to do that is through Oculus Home by going to `Settings > Beta 
 
 If you keep the system button pressed on your Vive controller you should get a menu that allows you to reset your seated position. If this option is not present, then the game has not been detected as a seated experience.
 
-For those games you should try pressing the Back button or both Thumbsticks on the Xbox controller to attempt a recenter. When a game triggers a recenter it will be detected by Revive as a seated experience. 
-
 ## I can't skip the first-time setup in Oculus Home
 
 You should press Skip before entering the first-time setup or else you will get stuck.
