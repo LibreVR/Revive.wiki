@@ -6,7 +6,7 @@ The quickest way to do that is through Oculus Home by going to `Settings > Beta 
 
 ## My position in the game is incorrect
 
-If you keep the system button pressed on your Vive controller you should get a menu that allows you to reset your seated position. If this option is not present, then the game has not been detected as a seated experience.
+If you keep the system button pressed on your Vive controller you should get a menu that allows you to reset your seated position. If this option is not present, then the game is not a seated experience and the position shouldn't need to be recentered.
 
 ## I can't skip the first-time setup in Oculus Home
 
