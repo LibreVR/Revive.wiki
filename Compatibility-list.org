@@ -85,6 +85,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |vTime|Working||Free|
 |VRIDEO|Working|HTC Vive Version Available on Steam Store|Free|
 |Woofbert VR|Working||Free|
+|Xbox Streaming App|Not Working||Free|
 |ZR Zombie Riot|Working||$19.99|Yes|
 
 ** Steam games
