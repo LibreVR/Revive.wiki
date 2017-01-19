@@ -8,6 +8,8 @@ You can also refer to a [troubleshooting list](https://github.com/LibreVR/Revive
 
 # Running games
 
+Make sure you have SteamVR running before following these instructions. Revive will not be running and Oculus Games will not be available when SteamVR isn't running.
+
 ## Oculus Home games
 
 These games will be automatically detected and can be started from either Steam, Viveport or the Revive Dashboard.
