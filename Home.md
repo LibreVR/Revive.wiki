@@ -8,7 +8,7 @@ You can also refer to a [troubleshooting list](https://github.com/LibreVR/Revive
 
 # Running games
 
-Make sure you have SteamVR running before following these instructions. Revive will not be active and Oculus Games will not be available when SteamVR isn't running.
+Make sure you have SteamVR running before following these instructions. Revive will not be active and Oculus Games will not be available in your Steam Library when SteamVR isn't running.
 
 ## Oculus Home games
 
