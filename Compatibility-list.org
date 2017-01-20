@@ -38,6 +38,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Feral Rites|Working||€29.99|
 |First Contact|Working|The demo/tutorial for Touch)|Free|Yes|
 |Fly to Kuma|Working||€14.99|
+|G2A Land|Working|| - |
 |Henry|Working||Free|
 |Herobound|Working||€9.99|
 |Hitman GO: VR Edition|Working||€9.99|
