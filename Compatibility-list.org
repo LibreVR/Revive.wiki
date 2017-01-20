@@ -26,6 +26,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Darknet|Working||€9.99|
 |Dead and Buried|Working||$39.99|Yes|
 |Dead Secret|Available in steam||€14.99|
+|Dear Angelica|Working||Free|
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99|
 |Dragon Front|Partially working|Launches but Matchmaking not working||
 |Dreadhalls|Working||€9.99|
