@@ -53,7 +53,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Medium|Working||$29.99|Yes|
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free|
 |Mount Wingsuit|Working||$20|Yes|
-|Nature Treks VR|Not Launching||$9.99|No|
+|Nature Treks VR|Not Launching||$9.99|
 |Ocean Rift|Working||€9.99|
 |Oculus 360 Photos|Unplayable||Free|
 |Oculus Avatars|Working||Free|Yes|
