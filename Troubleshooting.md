@@ -4,6 +4,10 @@ Newly installed games will give you an `Entitlement check failed` or `Oculus Rif
 
 The quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`. If it still fails, try rebooting your computer.
 
+## I still can't get any of the Oculus Games to launch on my headset
+
+If you are using a virus scanner other than Windows Defender, then your virus scanner may be blocking Revive from injecting its code into the game you're trying to launch. Revive has only been tested with Windows Defender and there are [plenty of reasons to use it in favor of other virus scanners](http://robert.ocallahan.org/2017/01/disable-your-antivirus-software-except.html).
+
 ## My position in the game is incorrect
 
 If you keep the system button pressed on your Vive controller you should get a menu that allows you to reset your seated position. If this option is not present, then the game is not a seated experience and the position shouldn't need to be recentered.
