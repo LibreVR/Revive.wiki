@@ -100,6 +100,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dirt Rally|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]].|
 |Discovering Space 2|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]]|
 |Obduction|Working|SteamVR Beta (Async Reprojection) and Revive 1.0 Preview [[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]] and add -vr launch option to Steam game properties.|
+|Robinson:The Journey|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]], go to the folder with the executable you patched and rename `xinput1_3.dll` to `xinput9_1_0.dll`.|
 |Subnautica|Untested|Has native OpenVR support.|
 
 ** Standalone games
