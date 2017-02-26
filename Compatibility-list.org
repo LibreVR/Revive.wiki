@@ -80,7 +80,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Climb|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/403][issue #403]]|€49.99|Yes|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free|
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
-|The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]|$29.99|Yes|
+|The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
 |Toybox|Working||Free|Yes|
 |Ultrawings|Working||$24.99|Yes|
 |Viral Ex|Working||$9.99|Yes|
