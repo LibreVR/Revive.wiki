@@ -70,7 +70,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Quill beta|Working||$29.99|Yes|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99|
 |Ripcoil|Working||$9.99|Yes|
-|Robo Recall|Not working|$29.99|
+|Robo Recall|Not working|Headset error at start|$29.99|
 |Showdown|Working||Free|
 |Shufflepuck Cantina Deluxe|Working||€9.99|
 |Smashing the Battle|Working||€19.99|
