@@ -12,87 +12,87 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |----+------+-------|-----|-----|
 |2KVR Experience|Untested||$14.99|Yes|
 |Robinson:The Journey|Working||$39.99|No|
-|ADR1FT|Partially working|HTC Vive version available on Steam Store|€19.99|
-|Adventure Time: Magic Man's Head Games|Working||€4.99|
-|AltspaceVR |Working |Injector x64 works (though a Vive version is available)|Free|
-|AirMech: Command|Working||€39.99|
-|Anshar Wars 2|Working||AU$14.99|
-|Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99|
-|BlazeRush|Working||€9.99|
-|Boursin Sensorium Virtual Reality Experience|Working||?|
+|ADR1FT|Partially working|HTC Vive version available on Steam Store|€19.99||
+|Adventure Time: Magic Man's Head Games|Working||€4.99||
+|AltspaceVR |Working |Injector x64 works (though a Vive version is available)|Free||
+|AirMech: Command|Working||€39.99||
+|Anshar Wars 2|Working||AU$14.99||
+|Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99||
+|BlazeRush|Working||€9.99||
+|Boursin Sensorium Virtual Reality Experience|Working||?||
 |Bullet Train|Works|works with 1.01 release|Free|Yes|
-|Channel Island Suite|Working||Free|
-|Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99|
-|Damaged Core|Working||$29.99| 
-|Darknet|Working||€9.99|
+|Channel Island Suite|Working||Free||
+|Chronos|Working|Since a June 2016 update to Chronos, Nvidia Surround users must disable Surround or else launching Chronos will crash the Nvidia driver and cause the PC to reboot|€49.99||
+|Damaged Core|Working||$29.99||
+|Darknet|Working||€9.99||
 |Dead and Buried|Working||$39.99|Yes|
-|Dead Secret|Available in steam||€14.99|
-|Dear Angelica|Working||Free|
-|Defense Grid 2|Partially working|Freezes at random instances|€29.99|
-|Dragon Front|Partially working|Launches but Matchmaking not working||
-|Dreadhalls|Working||€9.99|
-|Eagle Flight|Working|Available in steam|$39.99|
-|Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99|
+|Dead Secret|Available in steam||€14.99||
+|Dear Angelica|Working||Free||
+|Defense Grid 2|Partially working|Freezes at random instances|€29.99||
+|Dragon Front|Partially working|Launches but Matchmaking not working|||
+|Dreadhalls|Working||€9.99||
+|Eagle Flight|Working|Available in steam|$39.99||
+|Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99||
 |Enigma Sphere|Untested||$19.99|Yes|
-|Esper 2|Working||€9.99|
-|EVE: Valkyrie|Working|Now available on steam|€59.99|
-|Farlands|Working||Free|
-|Feral Rites|Working||€29.99|
+|Esper 2|Working||€9.99||
+|EVE: Valkyrie|Working|Now available on steam|€59.99||
+|Farlands|Working||Free||
+|Feral Rites|Working||€29.99||
 |First Contact|Working|The demo/tutorial for Touch)|Free|Yes|
-|Fly to Kuma|Working||€14.99|
-|G2A Land|Working|| $9.99|
-|Henry|Working||Free|
-|Herobound|Working||€9.99|
-|Hitman GO: VR Edition|Working||€9.99|
+|Fly to Kuma|Working||€14.99||
+|G2A Land|Working|| $9.99||
+|Henry|Working||Free||
+|Herobound|Working||€9.99||
+|Hitman GO: VR Edition|Working||€9.99||
 |I expect you to die|Playable||$24.99|Yes|
-|Invasion!|Working||Free|
-|Introduction to Virtual Reality|Working||Free|
-|iOMoon|Working|works with the Steam version - use patch, not injector.|€14.99|
-|Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free|
-|Lost|Working||Free|
-|Lucky's Tale|Working||Free|
+|Invasion!|Working||Free||
+|Introduction to Virtual Reality|Working||Free||
+|iOMoon|Working|works with the Steam version - use patch, not injector.|€14.99||
+|Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free||
+|Lost|Working||Free||
+|Lucky's Tale|Working||Free||
 |Medium|Working||$29.99|Yes|
-|Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free|
+|Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free||
 |Mission:ISS|Working||Free|Yes|
 |Mount Wingsuit|Working||$20|Yes|
-|Nature Treks VR|Working||$9.99|
-|Ocean Rift|Working||€9.99|
-|Oculus 360 Photos|Unplayable||Free|
+|Nature Treks VR|Working||$9.99||
+|Ocean Rift|Working||€9.99||
+|Oculus 360 Photos|Unplayable||Free||
 |Oculus Avatars|Working||Free|Yes|
-|Oculus Dreamdeck|Working||Free|
+|Oculus Dreamdeck|Working||Free||
 |Oculus Touch Basics|Working||Free|Yes|
-|Oculus Video|Unplayable||Free|
-|Please Don't Touch Anything|Working||€14.99|
-|P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]||
-|Pinball FX2 VR|Working|New tables cannot be purchased in game|€14.99|
-|Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.||
+|Oculus Video|Unplayable||Free||
+|Please Don't Touch Anything|Working||€14.99||
+|P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|||
+|Pinball FX2 VR|Working|New tables cannot be purchased in game|€14.99||
+|Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|||
 |Pro Fishing Challenge VR|Working||Free|Yes|
-|Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99|
+|Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99||
 |Quill beta|Working||$29.99|Yes|
-|Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99|
+|Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99||
 |Ripcoil|Working||$9.99|Yes|
-|Robo Recall|Working|Working since Revive version 1.0.6|$29.99|
-|Showdown|Working||Free|
-|Shufflepuck Cantina Deluxe|Working||€9.99|
-|Smashing the Battle|Working||€19.99|
+|Robo Recall|Working|Working since Revive version 1.0.6|$29.99||
+|Showdown|Working||Free||
+|Shufflepuck Cantina Deluxe|Working||€9.99||
+|Smashing the Battle|Working||€19.99||
 |Superhot VR|Working||$24.99|Yes|
-|SwingStar|Untested||€4.99|
-|Technolust|Working||€19.99|
-|The Body VR|Working|HTC Vive Version Available on Steam Store|Free|
+|SwingStar|Untested||€4.99||
+|Technolust|Working||€19.99||
+|The Body VR|Working|HTC Vive Version Available on Steam Store|Free||
 |The Climb|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/403][issue #403]]|€49.99|Yes|
-|The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free|
-|The Rose and I|Working|Though an HTC Vive version is available on Steam|Free|
+|The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free||
+|The Rose and I|Working|Though an HTC Vive version is available on Steam|Free||
 |The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
 |Toybox|Working||Free|Yes|
 |Ultrawings|Working||$24.99|Yes|
 |Viral Ex|Working||$9.99|Yes|
-|VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99|
+|VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99||
 |VR Sports Challenge|Working||$29.99|Yes|
-|VR Tennis Online|Working||€24.99|
-|vTime|Working||Free|
-|VRIDEO|Working|HTC Vive Version Available on Steam Store|Free|
-|Woofbert VR|Working||Free|
-|Xbox Streaming App|Not Working||Free|
+|VR Tennis Online|Working||€24.99||
+|vTime|Working||Free||
+|VRIDEO|Working|HTC Vive Version Available on Steam Store|Free||
+|Woofbert VR|Working||Free||
+|Xbox Streaming App|Not Working||Free||
 |ZR Zombie Riot|Working||$19.99|Yes|
 
 ** Steam games
