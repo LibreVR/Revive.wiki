@@ -32,6 +32,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Disney Movies VR|Working||Free||
 |Dragon Front|Partially working|Launches but Matchmaking not working|||
 |Dreadhalls|Working||€9.99||
+|Drop Dead|Working||$19.99|Yes|
 |Eagle Flight|Working|Available in steam|$39.99||
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99||
 |Enigma Sphere|Untested||$19.99|Yes|
