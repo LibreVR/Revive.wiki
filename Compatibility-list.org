@@ -13,7 +13,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |2KVR Experience|Untested||$14.99|Yes|
 |Robinson:The Journey|Working|Available on Steam Store|$39.99|No|
 |ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
-|Adventure Time: Magic Man's Head Games|Working||€4.99||
+|Adventure Time: Magic Man's Head Games|Working|HTC Vive Version Available on Steam Store|€4.99||
 |AltspaceVR |Working |Injector x64 works (though a Vive version is available)|Free||
 |AirMech: Command|Working|HTC Vive Version Available on Steam Store|€39.99||
 |Anshar Wars 2|Working||AU$14.99||
@@ -47,10 +47,10 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Henry|Working||Free||
 |Herobound|Working||€9.99||
 |Hitman GO: VR Edition|Working||€9.99||
-|I expect you to die|Playable||$24.99|Yes|
-|Invasion!|Working||Free||
+|I expect you to die|Playable|HTC Vive Version Available on Steam Store|$24.99|Yes|
+|Invasion!|Working|HTC Vive Version Available on Steam Store|Free||
 |Introduction to Virtual Reality|Working||Free||
-|iOMoon|Working|works with the Steam version - use patch, not injector.|€14.99||
+|iOMoon|Working|works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free||
 |Lost|Working||Free||
 |Lucky's Tale|Working||Free||
