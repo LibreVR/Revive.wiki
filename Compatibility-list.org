@@ -11,11 +11,11 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Status|Remarks|Price|Touch|
 |----+------+-------|-----|-----|
 |2KVR Experience|Untested||$14.99|Yes|
-|Robinson:The Journey|Working||$39.99|No|
-|ADR1FT|Partially working|HTC Vive version available on Steam Store|€19.99||
+|Robinson:The Journey|Working|Available on Steam Store|$39.99|No|
+|ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working||€4.99||
 |AltspaceVR |Working |Injector x64 works (though a Vive version is available)|Free||
-|AirMech: Command|Working||€39.99||
+|AirMech: Command|Working|HTC Vive Version Available on Steam Store|€39.99||
 |Anshar Wars 2|Working||AU$14.99||
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99||
 |BlazeRush|Working||€9.99||
@@ -29,15 +29,16 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dead Secret|Available in steam||€14.99||
 |Dear Angelica|Working||Free||
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99||
-|Disney Movies VR|Working||Free||
+|Disney Movies VR|Working|HTC Vive Version Available on Steam Store|Free||
 |Dragon Front|Partially working|Launches but Matchmaking not working|||
 |Dreadhalls|Working||€9.99||
+|Dream n°1|Working||Free|Yes|
 |Drop Dead|Working||$19.99|Yes|
-|Eagle Flight|Working|Available in steam|$39.99||
+|Eagle Flight|Working|HTC Vive Version Available on Steam Store|$39.99||
 |Edge of Nowhere|Working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]|€39.99||
 |Enigma Sphere|Untested||$19.99|Yes|
 |Esper 2|Working||€9.99||
-|EVE: Valkyrie|Working|Now available on steam|€59.99||
+|EVE: Valkyrie|Working|HTC Vive Version Available on Steam Store|€59.99||
 |Farlands|Working||Free||
 |Feral Rites|Working||€29.99||
 |First Contact|Working|The demo/tutorial for Touch)|Free|Yes|
@@ -53,6 +54,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free||
 |Lost|Working||Free||
 |Lucky's Tale|Working||Free||
+|Magnetique|Working||Free|Yes|
 |Medium|Working||$29.99|Yes|
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free||
 |Mission:ISS|Working||Free|Yes|
@@ -64,9 +66,9 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Oculus Dreamdeck|Working||Free||
 |Oculus Touch Basics|Working||Free|Yes|
 |Oculus Video|Unplayable||Free||
-|Please Don't Touch Anything|Working||€14.99||
+|Please Don't Touch Anything|Working|HTC Vive Version Available on Steam Store|€14.99||
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|||
-|Pinball FX2 VR|Working|New tables cannot be purchased in game|€14.99||
+|Pinball FX2 VR|Working|New tables cannot be purchased in game / HTC Vive Version Now Available on Steam Store|€14.99||
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|||
 |Pro Fishing Challenge VR|Working||Free|Yes|
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99||
@@ -101,9 +103,9 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Status|Remarks|
 |----+------+-------|
 |ADR1FT|Partially working|[[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
-|Assetto Corsa|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the RevivePatch instructions]].|
+|Assetto Corsa|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][HTC Vive Version Now Available on Steam Store]].|
 |Dirt Rally|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]].|
-|Discovering Space 2|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]]|
+|Discovering Space 2|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][HTC Vive Version Now Available on Steam Store]]|
 |Obduction|Working|Now available in native SteamVR |
 |Robinson:The Journey|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]], go to the folder with the executable you patched and rename `xinput1_3.dll` to `xinput9_1_0.dll`.|
 |Subnautica|Untested|Has native OpenVR support.|
