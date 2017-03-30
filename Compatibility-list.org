@@ -74,6 +74,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Pro Fishing Challenge VR|Working||Free|Yes|
 |Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store|€9.99||
 |Quill beta|Working||$29.99|Yes|
+|Rockband VR|Working|49.99$|Yes|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99||
 |Ripcoil|Working||$9.99|Yes|
 |Robo Recall|Working|Working since Revive version 1.0.6|$29.99||
