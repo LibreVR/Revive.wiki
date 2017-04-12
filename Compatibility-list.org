@@ -30,7 +30,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dear Angelica|Working||Free||
 |Defense Grid 2|Partially working|Freezes at random instances|€29.99||
 |Disney Movies VR|Working|HTC Vive Version Available on Steam Store|Free||
-|Dragon Front|Partially working|Launches but Matchmaking not working|||
+|Dragon Front|working||||
 |Dreadhalls|Working||€9.99||
 |Dream n°1|Working||Free|Yes|
 |Drop Dead|Working||$19.99|Yes|
