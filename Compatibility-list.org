@@ -92,7 +92,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
 |Toybox|Working||Free|Yes|
 |Ultrawings|Working||$24.99|Yes|
-|Valkyrie Blade|Not Working||Free|
+|Valkyrie Blade|Not Working||Free||
 |Viral Ex|Working||$9.99|Yes|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99||
 |VR Sports Challenge|Working||$29.99|Yes|
