@@ -20,7 +20,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99||
 |BlazeRush|Working||€9.99||
 |Boursin Sensorium Virtual Reality Experience|Working||?||
-|Bullet Train|Works|works with 1.01 release|Free|Yes|
+|Bullet Train|Working|works with 1.01 release|Free|Yes|
 |Channel Island Suite|Working||Free||
 |Chronos|Working|Like some other games (e.g. Elite Dangerous), you must disable Nvidia Surround or Nvidia driver will crash and reboot the PC|€49.99||
 |Damaged Core|Working||$29.99||
@@ -48,12 +48,12 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Henry|Working||Free||
 |Herobound|Working||€9.99||
 |Hitman GO: VR Edition|Working||€9.99||
-|I expect you to die|Playable|HTC Vive Version Available on Steam Store|$24.99|Yes|
+|I Expect You to Die|Playable|HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Invasion!|Working|HTC Vive Version Available on Steam Store|Free||
 |Introduction to Virtual Reality|Working||Free||
 |iOMoon|Working|works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free||
-|Landfall|Working||€29.99|Yes|
+|Landfall|Working||€29.99||
 |Lost|Working||Free||
 |Lucky's Tale|Working||Free||
 |Magnetique|Working||Free|Yes|
@@ -78,7 +78,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Rockband VR|Working|49.99$|Yes|
 |Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99||
 |Ripcoil|Working||$9.99|Yes|
-|Robo Recall|Working|Working since Revive version 1.0.6|$29.99||
+|Robo Recall|Working|Working since Revive version 1.0.6|$29.99|Yes|
 |Showdown|Working||Free||
 |Shufflepuck Cantina Deluxe|Working||€9.99||
 |Smashing the Battle|Working||€19.99||
@@ -92,7 +92,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
 |Toybox|Working||Free|Yes|
 |Ultrawings|Working||$24.99|Yes|
-|Valkyrie Blade|Working|HTC Vive Version Available on Steam Store|Free||
+|Valkyrie Blade|Working|HTC Vive Version Available on Steam Store|Free|Yes|
 |Viral Ex|Working||$9.99|Yes|
 |VR Karts|Working|HTC Vive Version Available on Steam Store|€14.99||
 |VR Sports Challenge|Working||$29.99|Yes|
