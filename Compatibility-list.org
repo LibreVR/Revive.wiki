@@ -11,7 +11,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Status|Remarks|Price|Touch|
 |----+------+-------|-----|-----|
 |NBA 2KVR Experience|Untested|HTC Vive Version Available on Steam Store|$14.99|Yes|
-|Robinson:The Journey|Working|Available on Steam Store|$39.99|No|
+|Robinson: The Journey|Working|Available on Steam Store|$39.99|No|
 |ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working|HTC Vive Version Available on Steam Store|€4.99||
 |AltspaceVR |Working |Injector x64 works (though a Vive version is available)|Free||
@@ -48,7 +48,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Henry|Working||Free||
 |Herobound|Working||€9.99||
 |Hitman GO: VR Edition|Working||€9.99||
-|I Expect You to Die|Playable|HTC Vive Version Available on Steam Store|$24.99|Yes|
+|I Expect You to Die|Working|HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Invasion!|Working|HTC Vive Version Available on Steam Store|Free||
 |Introduction to Virtual Reality|Working||Free||
 |iOMoon|Working|works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
@@ -68,7 +68,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Oculus Dreamdeck|Working||Free||
 |Oculus Touch Basics|Working||Free|Yes|
 |Oculus Video|Unplayable||Free||
-|Please Don't Touch Anything|Working|HTC Vive Version Available on Steam Store|€14.99||
+|Please Don't Touch Anything 3D|Working|HTC Vive Version Available on Steam Store|€14.99||
 |P.O.L.L.E.N.|Unplayable|Rendering bug in right eye, [[https://github.com/LibreVR/Revive/issues/21][issue #21]]|||
 |Pinball FX2 VR|Working|New tables cannot be purchased in game / HTC Vive Version Now Available on Steam Store|€14.99||
 |Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|||
