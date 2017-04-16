@@ -10,7 +10,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 
 |Name|Status|Remarks|Price|Touch|
 |----+------+-------|-----|-----|
-|2KVR Experience|Untested||$14.99|Yes|
+|NBA 2KVR Experience|Untested|HTC Vive Version Available on Steam Store|$14.99|Yes|
 |Robinson:The Journey|Working|Available on Steam Store|$39.99|No|
 |ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working|HTC Vive Version Available on Steam Store|€4.99||
