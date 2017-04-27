@@ -28,12 +28,13 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dead and Buried|Working||$39.99|Yes|
 |Dead Secret|Available in steam||€14.99||
 |Dear Angelica|Working||Free||
-|Defense Grid 2|Partially working|Freezes at random instances|€29.99||
+|Defense Grid 2|Working||€29.99||
 |Disney Movies VR|Working|HTC Vive Version Available on Steam Store|Free||
 |Dragon Front|Working|||Yes
 |Dreadhalls|Working||€9.99||
 |Dream n°1|Working||Free|Yes|
 |Drop Dead|Working||$19.99|Yes|
+|Dungeon Chess|Working||$9.99|Yes|
 |Eagle Flight|Working|HTC Vive Version Available on Steam Store|$39.99||
 |Edge of Nowhere|Partially working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]] as well as drops frames when rotating [[https://github.com/LibreVR/Revive/issues/548][issue #548]]|€39.99||
 |Enigma Sphere|Untested|HTC Vive Version Available on Steam Store|$19.99|Yes|
