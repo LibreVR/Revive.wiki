@@ -111,7 +111,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |----+------+-------|
 |ADR1FT|Partially working|[[https://steamcommunity.com/app/300060/discussions/0/350533172680477831/][works with the Steam version - use patch, not injector.]]|
 |Assetto Corsa|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][HTC Vive Version Now Available on Steam Store]].|
-|Dirt Rally|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]]. Also makes sure you have the [DirectX End-User Runtime](https://www.microsoft.com/en-us/download/details.aspx?id=35) installed.|
+|Dirt Rally|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]]. Also makes sure you have the [[https://www.microsoft.com/en-us/download/details.aspx?id=35][DirectX End-User Runtime]] installed.|
 |Discovering Space 2|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][HTC Vive Version Now Available on Steam Store]]|
 |Obduction|Working|Now available in native SteamVR |
 |Robinson:The Journey|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]].|
