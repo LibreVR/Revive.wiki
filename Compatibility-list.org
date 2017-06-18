@@ -14,6 +14,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Robinson: The Journey|Working|Available on Steam Store|$39.99|No|
 |ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working|HTC Vive Version Available on Steam Store|€4.99||
+|AFFECTED - The Manor PC|Untested||$7.99|Yes|
 |AltspaceVR |Working |Injector x64 works (though a Vive version is available)|Free||
 |AirMech: Command|Working|HTC Vive Version Available on Steam Store|€39.99||
 |Anshar Wars 2|Working||AU$14.99||
@@ -48,6 +49,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Giant Cop|Unplayable|| 24.99$||
 |Henry|Working||Free||
 |Herobound|Working||€9.99||
+|Heroes of the Seven Seas|Untested|HTC Vive Version Available on Steam Store|$6.99|Yes|
 |Hitman GO: VR Edition|Working||€9.99||
 |I Expect You to Die|Working|HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Invasion!|Working|HTC Vive Version Available on Steam Store|Free||
@@ -92,6 +94,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free||
 |The Rose and I|Working|Though an HTC Vive version is available on Steam|Free||
 |The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
+|Titan Slayer|Untested|HTC Vive Version Available on Steam Store|$12.99|Yes|
 |Toybox|Working||Free|Yes|
 |Ultrawings|Working||$24.99|Yes|
 |Valkyrie Blade|Working|HTC Vive Version Available on Steam Store|Free|Yes|
