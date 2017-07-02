@@ -46,7 +46,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |First Contact|Working|The demo/tutorial for Touch|Free|Yes|
 |Fly to Kuma|Working||€14.99||
 |G2A Land|Working|| $9.99||
-|Giant Cop|Unplayable|[[HTC Vive Version Available on Steam Store][http://store.steampowered.com/app/451080/Giant_Cop_Justice_Above_All/]]| 24.99$||
+|Giant Cop|Unplayable|HTC Vive Version Available on Steam Store| 24.99$||
 |Henry|Working||Free||
 |Herobound|Working||€9.99||
 |Heroes of the Seven Seas|Working|HTC Vive Version Available on Steam Store|$6.99|Yes|
