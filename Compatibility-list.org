@@ -27,17 +27,17 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Damaged Core|Working||$29.99||
 |Darknet|Working||€9.99||
 |Dead and Buried|Working||$39.99|Yes|
-|Dead Secret|Available in steam||€14.99||
+|Dead Secret|Working|HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working||Free||
 |Defense Grid 2|Working||€29.99||
 |Disney Movies VR|Working|HTC Vive Version Available on Steam Store|Free||
 |Dragon Front|Working|||Yes
-|Dreadhalls|Working||€9.99||
+|Dreadhalls|Working|HTC Vive Version Available on Steam Store|€9.99||
 |Dream n°1|Working||Free|Yes|
 |Drop Dead|Working||$19.99|Yes|
 |Dungeon Chess|Working||$9.99|Yes|
 |Eagle Flight|Working|HTC Vive Version Available on Steam Store|$39.99||
-|Edge of Nowhere|Partially working|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]] as well as drops frames when rotating [[https://github.com/LibreVR/Revive/issues/548][issue #548]]|€39.99||
+|Edge of Nowhere|Completable|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]. For this game it is recommended to disable asynchronous reprojection and enable always-on reprojection see [[https://github.com/LibreVR/Revive/issues/577][issue #577]]|€39.99||
 |Enigma Sphere|Untested|HTC Vive Version Available on Steam Store|$19.99|Yes|
 |Esper 2|Working||€9.99||
 |EVE: Valkyrie|Working|HTC Vive Version Available on Steam Store|€39.99||
