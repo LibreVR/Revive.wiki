@@ -60,7 +60,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Lost|Working||Free||
 |Lucky's Tale|Working||Free||
 |Magnetique|Working||Free|Yes|
-|Medium|Working||$29.99|Yes|
+|Medium|Not working|Requires revive to be updated. See issue #677|$29.99|Yes|
 |Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free||
 |Mission:ISS|Working||Free|Yes|
 |Mount Wingsuit|Working||$20|Yes|
