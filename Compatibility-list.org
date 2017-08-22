@@ -26,7 +26,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Chronos|Working|Like some other games (e.g. Elite Dangerous), you must disable Nvidia Surround or Nvidia driver will crash and reboot the PC|€49.99||
 |Damaged Core|Working||$29.99||
 |Darknet|Working||€9.99||
-|Dead and Buried|Working||$39.99|Yes|
+|Dead and Buried|Not Working|Known performance issues [[https://github.com/LibreVR/Revive/issues/734][#734]]|$39.99|Yes|
 |Dead Secret|Working|HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working||Free||
 |Defense Grid 2|Working||€29.99||
