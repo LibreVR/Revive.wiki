@@ -10,7 +10,7 @@ If you are using a virus scanner other than Windows Defender, then your virus sc
 
 ## My position in the game is incorrect
 
-If you keep the system button pressed on your Vive controller you should get a menu that allows you to reset your seated position. If this option is not present, then the game is not a seated experience and the position shouldn't need to be recentered.
+When you put on the headset you can re-center your position by opening the dashboard, going to Settings and clicking "Reset Seated Position". Many Oculus games also provide in-game button bindings to recenter your position.
 
 ## I can't skip the first-time setup in Oculus Home
 
