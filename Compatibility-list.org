@@ -21,12 +21,12 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99||
 |BlazeRush|Working||€9.99||
 |Boursin Sensorium Virtual Reality Experience|Working||?||
-|Bullet Train|Working|works with 1.01 release|Free|Yes|
+|Bullet Train|Working||Free|Yes|
 |Channel Island Suite|Working||Free||
 |Chronos|Working|Like some other games (e.g. Elite Dangerous), you must disable Nvidia Surround or Nvidia driver will crash and reboot the PC|€49.99||
 |Damaged Core|Working||$29.99||
 |Darknet|Working||€9.99||
-|Dead and Buried|Not Working|Use the beta version of Revive|$39.99|Yes|
+|Dead and Buried|Working|Use the beta version of Revive|$39.99|Yes|
 |Dead Secret|Working|HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working||Free||
 |Defense Grid 2|Working||€29.99||
