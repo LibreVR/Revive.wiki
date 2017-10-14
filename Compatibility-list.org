@@ -38,7 +38,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dungeon Chess|Working||$9.99|Yes|
 |Discovery VR|Untested|[[https://www.viveport.com/apps/2689d7dc-b893-4a54-86a4-59c9a01d729e][HTC Vive Version Available on HTC Viveport Store]]|Free||
 |Eagle Flight|Working|HTC Vive Version Available on Steam Store|$39.99||
-|Edge of Nowhere|Completable|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]]. For this game it is recommended to disable asynchronous reprojection and enable always-on reprojection see [[https://github.com/LibreVR/Revive/issues/577][issue #577]]|€39.99||
+|Edge of Nowhere|Completable|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]].|€39.99||
 |Enigma Sphere|Untested|HTC Vive Version Available on Steam Store|$19.99|Yes|
 |Esper 2|Working||€9.99||
 |EVE: Valkyrie|Working|HTC Vive Version Available on Steam Store|€39.99||
@@ -93,7 +93,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |SwingStar|Untested|HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
 |Technolust|Working|Available on Steam Store|€19.99||
 |The Body VR|Working|HTC Vive Version Available on Steam Store|Free||
-|The Climb|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/403][issue #403]] Recommended settings: interleaved reprojection enabled, asynchronous reprojection disabled|€49.99|Yes|
+|The Climb|Working|Make sure you have Asynchronous Reprojection enabled.|€49.99|Yes|
 |The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free||
 |The Rose and I|Working|HTC Vive Version Available on Steam Store|Free||
 |The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
