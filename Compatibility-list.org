@@ -10,6 +10,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 
 |Name|Status|Remarks|Price|Touch|
 |----+------+-------|-----|-----|
+|Arktika.1|Working|Enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
 |NBA 2KVR Experience|Untested|HTC Vive Version Available on Steam Store|$14.99|Yes|
 |Robinson: The Journey|Working|Available on Steam Store|$39.99|No|
 |ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
