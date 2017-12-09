@@ -137,4 +137,4 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale." / [[http://store.steampowered.com/app/465780/New_Retro_Arcade_Neon/][HTC Vive Version Available on Steam Store as New Retro Arcade: Neon]]|
 |Red Bull Air Race The Game|NOT Working|Oculus Rift DK2 games are not supported.|
 |Visir 0.9|Working||
-|War Thunder|Working|Now Compatible with the HTC Vive  [[https://www.reddit.com/r/Vive/comments/4ndsw3/psa_how_to_launch_war_thunder_on_vive/ / HTC Vive Version Available on Steam Store][- please follow these instructions]]|
+|War Thunder|Working|Now Compatible with the HTC Vive  [[https://www.reddit.com/r/Vive/comments/4ndsw3/psa_how_to_launch_war_thunder_on_vive/][- please follow these instructions]]|
