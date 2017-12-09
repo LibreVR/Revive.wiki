@@ -124,7 +124,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dirt Rally|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]]. Also makes sure you have the [[https://www.microsoft.com/en-us/download/details.aspx?id=35][DirectX End-User Runtime]] installed.|
 |Discovering Space 2|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][HTC Vive Version Now Available on Steam Store]]|
 |Obduction|Working|[[http://store.steampowered.com/app/306760/Obduction/][HTC Vive Version Available on Steam Store]]|
-|Robinson:The Journey|Working|[[https://github.com/LibreVR/Revive/wiki#steam-games][Follow the patching instructions]].|
+|Robinson: The Journey|Working|[[http://store.steampowered.com/app/579820/Robinson_The_Journey/][HTC Vive Version Available on Steam Store]].|
 |Subnautica|Untested|[[http://store.steampowered.com/app/264710/Subnautica/][HTC Vive Version Available on Steam Store]]|
 
 ** Standalone games
