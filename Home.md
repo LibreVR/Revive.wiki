@@ -36,6 +36,12 @@ Some games are designed around the Xbox controller and will not function without
 
 Your Vive controllers will be used to emulate the Oculus Touch. The mapping is designed to be as intuitive as possible, if you want to learn how to use it you can launch the Oculus Touch Basics tutorial from the dashboard.
 
+Here's an illustration of the mapping to guide the tutorial:
+
+![Vive Controller Mapping](https://user-images.githubusercontent.com/2028870/34043679-5f458c20-e1a2-11e7-9fa8-d3cefaa6cc12.png)
+
+The Trigger, Grip and Menu button are mapped normally on the Vive controller.
+
 ## Oculus Remote
 
 Some games have support for the Oculus Remote instead of the Oculus Touch. If so, you can turn off one of your Vive controllers and use the remaining one as the Oculus Remote. The remote maps the touchpad as a DPad with an `Enter` button in the middle, just like the Oculus Remote. The Application Menu serves as the `Back` button.
