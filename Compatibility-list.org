@@ -133,7 +133,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |----+------+-------|
 |Ark: Survival Evolved|Partially Working|Use Revive injector on ShooterGame.exe. Activate HMD in options. Crashes occassionally|
 |Blocks_Leap Motion|Working|Use Revive injector in oculus 1.3 build folder on "Blocks.exe" executable|
-|I Expect You to Die|Working|[[http://store.steampowered.com/app/587430/I_Expect_You_To_Die/][HTC Vive Version Available on Steam Store]|
+|I Expect You to Die|Working|[[http://store.steampowered.com/app/587430/I_Expect_You_To_Die/][HTC Vive Version Available on Steam Store]]|
 |Nanai|Working||
 |NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale." / [[http://store.steampowered.com/app/465780/New_Retro_Arcade_Neon/][HTC Vive Version Available on Steam Store as New Retro Arcade: Neon]]|
 |Red Bull Air Race The Game|NOT Working|Oculus Rift DK2 games are not supported.|
