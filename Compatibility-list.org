@@ -61,7 +61,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |iOMoon|Working|works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
 |Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free||
 |Landfall|Working||€29.99||
-|Lone echo|Working||€39.99||
+|Lone echo|Working||€39.99|Yes|
 |Lost|Working||Free||
 |Lucky's Tale|Working||Free||
 |Magnetique|Working||Free|Yes|
