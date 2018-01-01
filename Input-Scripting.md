@@ -6,7 +6,7 @@ You can do this by finding the game in your `Oculus Apps\Software` folder and us
 
 # Scripting documentation
 
-The default input mapping can be seen in the repository: https://github.com/LibreVR/Revive/blob/master/Revive/default.lua
+The default input mapping can be seen in the repository, it may be helpful to download it as a base for your new script: https://github.com/LibreVR/Revive/blob/master/Revive/default.lua
 
 Each input script is associated with a certain controller and has access to the following pre-defined globals:
 
