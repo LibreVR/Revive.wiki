@@ -1,6 +1,6 @@
 # Overview
 
-Revive supports scripting the Oculus Touch input mapping, this allows for full customization of any part of the input mapping. Scripts are loaded from `Documents\Revive`, while it is possible to get Revive to load your script by default, it's often preferable to make your script game-specific.
+Revive supports scripting the Oculus Touch input mapping, this allows for full customization of any part of the input mapping. Scripts are loaded from `Documents\Revive`, while it is possible to get Revive to load your script by default (by naming it `default.lua`), it's often preferable to make your script game-specific.
 
 You can do this by finding the game in your `Oculus Apps\Software` folder and using the folder name as the name for your input script. For example a script written specifically for Robo Recall would be named `epic-games-odin.lua`. This ensures that every time Robo Recall is started through either the Revive Dashboard or through SteamVR the new script is loaded.
 
