@@ -24,7 +24,7 @@ After selecting the main executable the game will be injected into and show up o
 
 Oculus games that are distributed through Steam can't be injected into. For these games you can right-click the Revive tray icon on your desktop (bottom-right area of you taskbar) and select `Patch...`. This will open a file dialog that allows you to navigate to the main executable of the game you want to play.
 
-After selecting the main executable the two DLLs will be copied to the folder that will ensure the game always loads Revive when started through Steam.
+After selecting the main executable the two XInput DLLs will be copied to the folder that will ensure the game always loads Revive when started through Steam. Afterwards you can just start the game from your Steam Library as you normally would.
 
 # Controls
 
