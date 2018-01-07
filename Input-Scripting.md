@@ -28,7 +28,7 @@ Every function has access to a global `state` table that contains buttons and ax
 | A, B, X, Y       | Some custom controllers may expose extra buttons, they are unused.         |
 | ProximitySensor  | You can use this to determine whether the user has the headset on...       |
 
-The axes are in the array part of the table, they can be accessed with the indices 1 through 5. The commonly known axes are also given using the constants `SteamVR_Touchpad` and `SteamVR_Trigger`.
+The axes are in the array part of the table, they can be accessed with the indices 1 through 5. The commonly known axes are also given using the constants `state[SteamVR_Touchpad]` and `state[SteamVR_Trigger]`.
 
 An input mapping script needs to contain following functions. Each of these functions has the parameter `right_hand` which indicates whether or not the buttons are being queried for the right-handed touch controller (The one with the A and B buttons). 
 
