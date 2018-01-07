@@ -17,7 +17,18 @@ Each input script is associated with a certain controller and has access to the 
 | controller_model | The model name of this controller.                                  |
 | grip_mode        | The user configuration for the grip button. *Deprecated.*           |
 
-The state global is a table that contains buttons and axes, all buttons and axes have members that indicate whether it is `pressed` or `touched`. The axes are in the array part of the table, they can be accessed with the indices 1 through 5. The commonly known axes are also given using the constants `SteamVR_Touchpad` and `SteamVR_Trigger`.
+Every function has access to a global `state` table that contains buttons and axes. All buttons and axes have members that indicate whether it is `pressed` or `touched`. The following buttons are available:
+
+| Button           | Description                                                                |
+|------------------|----------------------------------------------------------------------------|
+| System           | The bottom-most button on the Vive controller, reserved for the dashboard. |
+| ApplicationMenu  | The top-most button on the Vive controller.                                |
+| Grip             | The side buttons on the controller.                                        |
+| DPad_[direction] | There are Left, Up, Right and Down variants for the DPad, they are unused. |
+| A, B, X, Y       | Some custom controllers may expose extra buttons, they are unused.         |
+| ProximitySensor  | You can use this to determine whether the user has the headset on...       |
+
+The axes are in the array part of the table, they can be accessed with the indices 1 through 5. The commonly known axes are also given using the constants `SteamVR_Touchpad` and `SteamVR_Trigger`.
 
 An input mapping script needs to contain following functions. Each of these functions has the parameter `right_hand` which indicates whether or not the buttons are being queried for the right-handed touch controller (The one with the A and B buttons). 
 
@@ -45,16 +56,16 @@ The constants that can be returned form this function are defined as follows:
 
 | Touch Constant          | Description                                                           |
 |-------------------------|-----------------------------------------------------------------------|
-| ovrTouch_A              | User in touching A button on the right controller.                    |
-| ovrTouch_B              | User in touching B button on the right controller.                    |
+| ovrTouch_A              | User is touching A button on the right controller.                    |
+| ovrTouch_B              | User is touching B button on the right controller.                    |
 | ovrTouch_RThumb         | User has a finger on the thumb stick of the right controller.         |
 | ovrTouch_RThumbRest     | User has a finger on the textured thumb rest of the right controller. |
-| ovrTouch_RIndexTrigger  | User in touching the index finger trigger on the right controller.    |
-| ovrTouch_X              | User in touching X button on the left controller.                     |
-| ovrTouch_Y              | User in touching Y button on the left controller.                     |
+| ovrTouch_RIndexTrigger  | User is touching the index finger trigger on the right controller.    |
+| ovrTouch_X              | User is touching X button on the left controller.                     |
+| ovrTouch_Y              | User is touching Y button on the left controller.                     |
 | ovrTouch_LThumb         | User has a finger on the thumb stick of the left controller.          |
 | ovrTouch_LThumbRest     | User has a finger on the textured thumb rest of the left controller.  |
-| ovrTouch_LIndexTrigger  | User in touching the index finger trigger on the left controller.     |
+| ovrTouch_LIndexTrigger  | User is touching the index finger trigger on the left controller.     |
 | ovrTouch_RIndexPointing | Users right index finger is pointing forward past the trigger.        |
 | ovrTouch_RThumbUp       | Users right thumb is up and away from buttons on the controller, a gesture that can be interpreted as right thumbs up. |
 | ovrTouch_LIndexPointing | Users left index finger is pointing forward past the trigger.         |
