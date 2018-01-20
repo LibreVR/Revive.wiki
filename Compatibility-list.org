@@ -54,6 +54,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Herobound|Working||€9.99||
 |Heroes of the Seven Seas|Working|HTC Vive Version Available on Steam Store|$6.99|Yes|
 |Hitman GO: VR Edition|Working||€9.99||
+|Hulu|Working||Free|Yes|
 |I Expect You to Die|Working|HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Immersive Combat|Untested|[[https://www.viveport.com/apps/3614dec5-c438-40db-96bd-67ac28465b07][HTC Vive Version Available on HTC Viveport Store]]|Free||
 |Invasion!|Working|HTC Vive Version Available on Steam Store|Free||
