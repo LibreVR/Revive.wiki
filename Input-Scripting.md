@@ -10,12 +10,12 @@ The default input mapping can be seen in the repository, it may be helpful to do
 
 Each input script is associated with a certain controller and has access to the following pre-defined globals:
 
-| Global           | Description                                                         |
-|------------------|---------------------------------------------------------------------|
-| state            | The last known state of the controller associated with this script. |
-| time             | Time in seconds when the last known state was queried.              |
-| controller_model | The model name of this controller.                                  |
-| grip_mode        | The user configuration for the grip button. *Deprecated.*           |
+| Global             | Description                                                         |
+|--------------------|---------------------------------------------------------------------|
+| `state`            | The last known state of the controller associated with this script. |
+| `time`             | Time in seconds when the last known state was queried.              |
+| `controller_model` | The model name of this controller.                                  |
+| `grip_mode`        | The user configuration for the grip button. *Deprecated.*           |
 
 Every function has access to a global `state` table that contains buttons and axes. All buttons and axes have members that indicate whether it is `pressed` or `touched`. The following buttons are available:
 
@@ -24,7 +24,7 @@ Every function has access to a global `state` table that contains buttons and ax
 | System           | The bottom-most button on the Vive controller, reserved for the dashboard. |
 | ApplicationMenu  | The top-most button on the Vive controller.                                |
 | Grip             | The side buttons on the controller.                                        |
-| DPad_[direction] | There are Left, Up, Right and Down variants for the DPad, they are unused. |
+| DPad_<direction> | There are Left, Up, Right and Down variants for the DPad, they are unused. |
 | A, B, X, Y       | Some custom controllers may use these to expose extra buttons.             |
 | ProximitySensor  | You can use this to determine whether the user has the headset on...       |
 
