@@ -19,14 +19,14 @@ Each input script is associated with a certain controller and has access to the 
 
 Every function has access to a global `state` table that contains buttons and axes. All buttons and axes have members that indicate whether it is `pressed` or `touched`. The following buttons are available:
 
-| Button           | Description                                                                |
-|------------------|----------------------------------------------------------------------------|
-| System           | The bottom-most button on the Vive controller, reserved for the dashboard. |
-| ApplicationMenu  | The top-most button on the Vive controller.                                |
-| Grip             | The side buttons on the controller.                                        |
-| DPad_<direction> | There are Left, Up, Right and Down variants for the DPad, they are unused. |
-| A, B, X, Y       | Some custom controllers may use these to expose extra buttons.             |
-| ProximitySensor  | You can use this to determine whether the user has the headset on...       |
+| Button             | Description                                                                |
+|--------------------|----------------------------------------------------------------------------|
+| System             | The bottom-most button on the Vive controller, reserved for the dashboard. |
+| ApplicationMenu    | The top-most button on the Vive controller.                                |
+| Grip               | The side buttons on the controller.                                        |
+| DPad_\<direction\> | There are Left, Up, Right and Down variants for the DPad, they are unused. |
+| A, B, X, Y         | Some custom controllers may use these to expose extra buttons.             |
+| ProximitySensor    | You can use this to determine whether the user has the headset on...       |
 
 The axes are in the array part of the table, they can be accessed with the indices 1 through 5. The commonly known axes are also given using the constants `state[SteamVR_Touchpad]` and `state[SteamVR_Trigger]`.
 
