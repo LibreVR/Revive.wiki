@@ -26,7 +26,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Brass Tactics: Arena|Working|Tested on the closed beta version. Seems fully functional. Does stutter a bit with large numbers of units on my 4790k GTX980 System.|Free|Yes|
 |Bullet Train|Working||Free|Yes|
 |Channel Island Suite|Working||Free||
-|Chronos|Working|Like some other games (e.g. Elite Dangerous), you must disable Nvidia Surround or Nvidia driver will crash and reboot the PC|€49.99||
+|Chronos|Working||€49.99||
 |Damaged Core|Working||$29.99||
 |Darknet|Working||€9.99||
 |Dead and Buried|Working|Use the beta version of Revive|$39.99|Yes|
