@@ -94,7 +94,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Shufflepuck Cantina Deluxe|Working||€9.99||
 |Smashing the Battle|Working|HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
 |Sparc|Working|HTC Vive Version Available on Steam Store|€19.99|Yes|
-|Summer Funland|Not Working!|| $19.99||
+|Summer Funland|Not Working!|Supproted HTC Vive Version is available only at Steam Store| $19.99|Yes|
 |Superhot VR|Working|HTC Vive Version Available on Steam Store|$19.99|Yes|
 |SwingStar|Untested|HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
 |Technolust|Working|Available on Steam Store|€19.99||
