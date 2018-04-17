@@ -49,7 +49,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Feral Rites|Working||€29.99||
 |First Contact|Working|The demo/tutorial for Touch|Free|Yes|
 |Fly to Kuma|Working||€14.99||
-|G2A Land|Working|| $9.99||
 |Giant Cop|Unplayable|HTC Vive Version Available on Steam Store| 24.99$||
 |Henry|Working||Free||
 |Herobound|Working||€9.99||
@@ -95,6 +94,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Shufflepuck Cantina Deluxe|Working||€9.99||
 |Smashing the Battle|Working|HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
 |Sparc|Working|HTC Vive Version Available on Steam Store|€19.99|Yes|
+|Summer Funland|Not Working!|| $19.99||
 |Superhot VR|Working|HTC Vive Version Available on Steam Store|$19.99|Yes|
 |SwingStar|Untested|HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
 |Technolust|Working|Available on Steam Store|€19.99||
