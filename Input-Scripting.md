@@ -1,3 +1,7 @@
+# Deprecated
+
+Input scripting will be replaced by SteamVR Input in version 1.4.0 of Revive. You can test an early version of the SteamVR input support in the beta: https://github.com/LibreVR/Revive/releases/tag/1.4.0
+
 # Overview
 
 Revive supports scripting the Oculus Touch input mapping, this allows for full customization of any part of the input mapping. Scripts are loaded from the `Documents\Revive\Input` folder, while it is possible to get Revive to load your script by default (by naming it `default.lua`), it's often preferable to make your script game-specific.
