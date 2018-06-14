@@ -78,7 +78,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Oculus Dreamdeck|Working|||Free||
 |Oculus Touch Basics|Working|||Free|Yes|
 |Oculus Video|Unplayable|||Free||
-|Paranormal Activity: The Lost Soul|Untested|||$29.99|Yes|
+|Paranormal Activity: The Lost Soul|Untested||HTC Vive Version Available on Steam Store|$29.99|Yes|
 |Please Don't Touch Anything 3D|Working||HTC Vive Version Available on Steam Store|€14.99||
 |P.O.L.L.E.N.|Unplayable||[[http://store.steampowered.com/app/393750/POLLEN/][HTC Vive Version Available on Steam Store]]|||
 |Pinball FX2 VR|Working||New tables cannot be purchased in game / HTC Vive Version Now Available on Steam Store|€14.99||
