@@ -8,117 +8,117 @@ Some games may not start due to the dashboard not properly detecting their locat
 
 Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus service, quickest way to do that is through Oculus Home `Settings > Beta > Restart Oculus`.
 
-|Name|Status|Remarks|Price|Touch|
-|----+------+-------|-----|-----|
-|Arktika.1|Working|Disable Async Reprojection and enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
-|NBA 2KVR Experience|Untested|HTC Vive Version Available on Steam Store|$14.99|Yes|
-|Robinson: The Journey|Working|Available on Steam Store|$39.99|No|
-|ADR1FT|Partially working|HTC Vive Version Available on Steam Store|€19.99||
-|Adventure Time: Magic Man's Head Games|Working|HTC Vive Version Available on Steam Store|€4.99||
-|AFFECTED - The Manor PC|Working||$7.99|Yes|
-|Aircar|Working||Free||
-|AltspaceVR |Working |Injector x64 work / HTC Vive Version Available on Steam Store|Free||
-|AirMech: Command|Working|HTC Vive Version Available on Steam Store|€39.99||
-|Anshar Wars 2|Working||AU$14.99||
-|Bazaar|Untested|HTC Vive Version Available on Steam Store|€4.99||
-|BlazeRush|Working||€9.99||
-|Boursin Sensorium Virtual Reality Experience|Working||?||
-|Brass Tactics: Arena|Working|Tested on the closed beta version. Seems fully functional. Does stutter a bit with large numbers of units on my 4790k GTX980 System.|Free|Yes|
-|Bullet Train|Working||Free|Yes|
-|Channel Island Suite|Working||Free||
-|Chronos|Working||€49.99||
-|Damaged Core|Working||$29.99||
-|Darknet|Working||€9.99||
-|Dead and Buried|Working|Use the beta version of Revive|$39.99|Yes|
-|Dead Secret|Working|HTC Vive Version Available on Steam Store|€14.99||
-|Dear Angelica|Working||Free||
-|Defense Grid 2|Working||€29.99||
-|Disney Movies VR|Working|HTC Vive Version Available on Steam Store|Free||
-|Dragon Front|Working|||Yes
-|Dreadhalls|Working|HTC Vive Version Available on Steam Store|€9.99||
-|Dream n°1|Working||Free|Yes|
-|Drop Dead|Working||$19.99|Yes|
-|Dungeon Chess|Working||$9.99|Yes|
-|Discovery VR|Untested|[[https://www.viveport.com/apps/2689d7dc-b893-4a54-86a4-59c9a01d729e][HTC Vive Version Available on HTC Viveport Store]]|Free||
-|Eagle Flight|Working|HTC Vive Version Available on Steam Store|$39.99||
-|Edge of Nowhere|Completable|Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]].|€39.99||
-|Enigma Sphere|Untested|HTC Vive Version Available on Steam Store|$19.99|Yes|
-|Esper 2|Working||€9.99||
-|EVE: Valkyrie|Working|HTC Vive Version Available on Steam Store|€39.99||
-|Farlands|Working||Free||
-|Feral Rites|Working||€29.99||
-|First Contact|Working|The demo/tutorial for Touch|Free|Yes|
-|Fly to Kuma|Working||€14.99||
-|Giant Cop|Unplayable|HTC Vive Version Available on Steam Store| 24.99$||
-|Henry|Working||Free||
-|Herobound|Working||€9.99||
-|Heroes of the Seven Seas|Working|HTC Vive Version Available on Steam Store|$6.99|Yes|
-|Hitman GO: VR Edition|Working||€9.99||
-|Hulu|Working||Free|Yes|
-|I Expect You to Die|Working|HTC Vive Version Available on Steam Store|$24.99|Yes|
-|Immersive Combat|Untested|[[https://www.viveport.com/apps/3614dec5-c438-40db-96bd-67ac28465b07][HTC Vive Version Available on HTC Viveport Store]]|Free||
-|Invasion!|Working|HTC Vive Version Available on Steam Store|Free||
-|Introduction to Virtual Reality|Working||Free||
-|iOMoon|Working|works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
-|Jaunt VR|Untested|HTC Vive Version Available on Steam Store|Free||
-|Landfall|Working||€29.99||
-|Lone echo|Working||€39.99|Yes|
-|Lost|Working||Free||
-|Lucky's Tale|Working||Free||
-|Magnetique|Working||Free|Yes|
-|Medium|Working|Use the beta version of Revive|$29.99|Yes|
-|Minecraft VR|Unplayable|Crashes shortly after showing the 360-degree environment|Free||
-|Mission:ISS|Working||Free|Yes|
-|Mount Wingsuit|Working|HTC Vive Version Available on Steam Store|$20|Yes|
-|Mountain Goat Mountain|Working||Free||
-|Nature Treks VR|Working|HTC Vive Version Available on Steam Store|$9.99||
-|Ocean Rift|Working||€9.99||
-|Oculus 360 Photos|Unplayable||Free||
-|Oculus Avatars|Working||Free|Yes|
-|Oculus Dreamdeck|Working||Free||
-|Oculus Touch Basics|Working||Free|Yes|
-|Oculus Video|Unplayable||Free||
-|Please Don't Touch Anything 3D|Working|HTC Vive Version Available on Steam Store|€14.99||
-|P.O.L.L.E.N.|Unplayable|[[http://store.steampowered.com/app/393750/POLLEN/][HTC Vive Version Available on Steam Store]]|||
-|Pinball FX2 VR|Working|New tables cannot be purchased in game / HTC Vive Version Now Available on Steam Store|€14.99||
-|Pool Nation FX Lite|Partially working|Scale too small, automatic camera changes: does not play well.|||
-|Pro Fishing Challenge VR|Working||Free|Yes|
-|Prosense|Untested|[[https://www.viveport.com/apps/d0087e3e-64df-4680-b73c-34155cf7a4b0][HTC Vive Version Available on HTC Viveport Store]]|Free||
-|Proton Pulse Plus|Untested|HTC Vive Version Available on Steam Store as Proton Pulse|€9.99||
-|Quill beta|Working||$29.99|Yes|
-|Rockband VR|Working|Microphone does not work, see issue [[https://github.com/LibreVR/Revive/issues/554][issue #554]]|$49.99|Yes|
-|Radial-G Racing Revolved|Untested|HTC Vive Version Available on Steam Store|€24.99||
-|Ripcoil|Working||$9.99|Yes|
-|Robo Recall|Working|Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
-|Showdown|Working||Free||
-|Shufflepuck Cantina Deluxe|Working||€9.99||
-|Smashing the Battle|Working|HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
-|Sparc|Working|HTC Vive Version Available on Steam Store|€19.99|Yes|
-|Summer Funland|Not Working!|Supproted HTC Vive Version is available only at Steam Store| $19.99|Yes|
-|Superhot VR|Working|HTC Vive Version Available on Steam Store|$19.99|Yes|
-|SwingStar|Untested|HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
-|Technolust|Working|Available on Steam Store|€19.99||
-|The Body VR|Working|HTC Vive Version Available on Steam Store|Free||
-|The Climb|Working|Make sure you have Asynchronous Reprojection enabled.|€49.99|Yes|
-|The Foo Show - Featuring Will Smith|Untested|HTC Vive Version Available on Steam Store|Free||
-|The Rose and I|Working|HTC Vive Version Available on Steam Store|Free||
-|The Unspoken|Partially Working|Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
-|THIS IS OUR FUTURE, The Nature Conservancy|Untested|[[https://www.viveport.com/apps/c3df4c7a-e1b0-40f6-9d3b-60f02300a5ad][HTC Vive Version Available on HTC Viveport Store]]|Free||
-|Thumper|Working|[[http://store.steampowered.com/app/356400/Thumper/][HTC Vive Version Available on Steam Store]]|$19.99|Yes|
-|Titan Slayer|Untested|HTC Vive Version Available on Steam Store|$12.99|Yes|
-|Toybox|Working||Free|Yes|
-|Ultrawings|Working|HTC Vive Version Available on Steam Store|$24.99|Yes|
-|Valkyrie Blade|Working|HTC Vive Version Available on Steam Store as Valkyrie Blade VR|Free|Yes|
-|Viral Ex|Working|HTC Vive Version Available on Steam Store|$9.99|Yes|
-|VR Karts|Working|HTC Vive Version Available on Steam Store as VR Karts SteamVR|€14.99||
-|VR Sports Challenge|Working||$29.99|Yes|
-|VR Tennis Online|Working||€24.99||
-|vTime|Working||Free||
-|VRIDEO|Working|HTC Vive Version Available on Steam Store|Free||
-|Wilson's Heart|Working||$39.99||
-|Woofbert VR|Working||Free||
-|Xbox Streaming App|Not Working||Free||
-|ZR Zombie Riot|Working|HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
+|Name|Revive Status|Remixed Status|Remarks|Price|Touch|
+|----+-------------+--------------+-------|-----|-----|
+|Arktika.1|Working||Disable Async Reprojection and enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
+|NBA 2KVR Experience|Untested||HTC Vive Version Available on Steam Store|$14.99|Yes|
+|Robinson: The Journey|Working||Available on Steam Store|$39.99|No|
+|ADR1FT|Partially working||HTC Vive Version Available on Steam Store|€19.99||
+|Adventure Time: Magic Man's Head Games|Working||HTC Vive Version Available on Steam Store|€4.99||
+|AFFECTED - The Manor PC|Working|||$7.99|Yes|
+|Aircar|Working|||Free||
+|AltspaceVR |Working||Injector x64 work / HTC Vive Version Available on Steam Store|Free||
+|AirMech: Command|Working||HTC Vive Version Available on Steam Store|€39.99||
+|Anshar Wars 2|Working|||AU$14.99||
+|Bazaar|Untested||HTC Vive Version Available on Steam Store|€4.99||
+|BlazeRush|Working|||€9.99||
+|Boursin Sensorium Virtual Reality Experience|Working|||?||
+|Brass Tactics: Arena|Working||Tested on the closed beta version. Seems fully functional. Does stutter a bit with large numbers of units on my 4790k GTX980 System.|Free|Yes|
+|Bullet Train|Working|||Free|Yes|
+|Channel Island Suite|Working|||Free||
+|Chronos|Working|||€49.99||
+|Damaged Core|Working|||$29.99||
+|Darknet|Working|||€9.99||
+|Dead and Buried|Working||Use the beta version of Revive|$39.99|Yes|
+|Dead Secret|Working||HTC Vive Version Available on Steam Store|€14.99||
+|Dear Angelica|Working|||Free||
+|Defense Grid 2|Working|||€29.99||
+|Disney Movies VR|Working||HTC Vive Version Available on Steam Store|Free||
+|Dragon Front|Working||||Yes
+|Dreadhalls|Working||HTC Vive Version Available on Steam Store|€9.99||
+|Dream n°1|Working|||Free|Yes|
+|Drop Dead|Working|||$19.99|Yes|
+|Dungeon Chess|Working|||$9.99|Yes|
+|Discovery VR|Untested||[[https://www.viveport.com/apps/2689d7dc-b893-4a54-86a4-59c9a01d729e][HTC Vive Version Available on HTC Viveport Store]]|Free||
+|Eagle Flight|Working||HTC Vive Version Available on Steam Store|$39.99||
+|Edge of Nowhere|Completable||Has a [[https://media.giphy.com/media/26BRzt7VyVARxNQ7m/giphy.gif][flickering problem]] on some objects, see [[https://github.com/LibreVR/Revive/issues/138][issue #138]].|€39.99||
+|Enigma Sphere|Untested||HTC Vive Version Available on Steam Store|$19.99|Yes|
+|Esper 2|Working|||€9.99||
+|EVE: Valkyrie|Working||HTC Vive Version Available on Steam Store|€39.99||
+|Farlands|Working|||Free||
+|Feral Rites|Working|||€29.99||
+|First Contact|Working||The demo/tutorial for Touch|Free|Yes|
+|Fly to Kuma|Working|||€14.99||
+|Giant Cop|Unplayable||HTC Vive Version Available on Steam Store| 24.99$||
+|Henry|Working|||Free||
+|Herobound|Working|||€9.99||
+|Heroes of the Seven Seas|Working||HTC Vive Version Available on Steam Store|$6.99|Yes|
+|Hitman GO: VR Edition|Working|||€9.99||
+|Hulu|Working|||Free|Yes|
+|I Expect You to Die|Working||HTC Vive Version Available on Steam Store|$24.99|Yes|
+|Immersive Combat|Untested||[[https://www.viveport.com/apps/3614dec5-c438-40db-96bd-67ac28465b07][HTC Vive Version Available on HTC Viveport Store]]|Free||
+|Invasion!|Working||HTC Vive Version Available on Steam Store|Free||
+|Introduction to Virtual Reality|Working|||Free||
+|iOMoon|Working||works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
+|Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
+|Landfall|Working|||€29.99||
+|Lone echo|Working|||€39.99|Yes|
+|Lost|Working|||Free||
+|Lucky's Tale|Working|||Free||
+|Magnetique|Working|||Free|Yes|
+|Medium|Working||Use the beta version of Revive|$29.99|Yes|
+|Minecraft VR|Unplayable||Crashes shortly after showing the 360-degree environment|Free||
+|Mission:ISS|Working|||Free|Yes|
+|Mount Wingsuit|Working||HTC Vive Version Available on Steam Store|$20|Yes|
+|Mountain Goat Mountain|Working|||Free||
+|Nature Treks VR|Working||HTC Vive Version Available on Steam Store|$9.99||
+|Ocean Rift|Working|||€9.99||
+|Oculus 360 Photos|Unplayable|||Free||
+|Oculus Avatars|Working|||Free|Yes|
+|Oculus Dreamdeck|Working|||Free||
+|Oculus Touch Basics|Working|||Free|Yes|
+|Oculus Video|Unplayable|||Free||
+|Please Don't Touch Anything 3D|Working||HTC Vive Version Available on Steam Store|€14.99||
+|P.O.L.L.E.N.|Unplayable||[[http://store.steampowered.com/app/393750/POLLEN/][HTC Vive Version Available on Steam Store]]|||
+|Pinball FX2 VR|Working||New tables cannot be purchased in game / HTC Vive Version Now Available on Steam Store|€14.99||
+|Pool Nation FX Lite|Partially working||Scale too small, automatic camera changes: does not play well.|||
+|Pro Fishing Challenge VR|Working|||Free|Yes|
+|Prosense|Untested||[[https://www.viveport.com/apps/d0087e3e-64df-4680-b73c-34155cf7a4b0][HTC Vive Version Available on HTC Viveport Store]]|Free||
+|Proton Pulse Plus|Untested||HTC Vive Version Available on Steam Store as Proton Pulse|€9.99||
+|Quill beta|Working|||$29.99|Yes|
+|Rockband VR|Working||Microphone does not work, see issue [[https://github.com/LibreVR/Revive/issues/554][issue #554]]|$49.99|Yes|
+|Radial-G Racing Revolved||Untested|HTC Vive Version Available on Steam Store|€24.99||
+|Ripcoil|Working|||$9.99|Yes|
+|Robo Recall|Working||Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
+|Showdown|Working|||Free||
+|Shufflepuck Cantina Deluxe|Working|||€9.99||
+|Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
+|Sparc|Working||HTC Vive Version Available on Steam Store|€19.99|Yes|
+|Summer Funland|Not Working!||Supproted HTC Vive Version is available only at Steam Store| $19.99|Yes|
+|Superhot VR|Working||HTC Vive Version Available on Steam Store|$19.99|Yes|
+|SwingStar|Untested||HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
+|Technolust|Working||Available on Steam Store|€19.99||
+|The Body VR|Working||HTC Vive Version Available on Steam Store|Free||
+|The Climb|Working||Make sure you have Asynchronous Reprojection enabled.|€49.99|Yes|
+|The Foo Show - Featuring Will Smith|Untested||HTC Vive Version Available on Steam Store|Free||
+|The Rose and I|Working||HTC Vive Version Available on Steam Store|Free||
+|The Unspoken|Partially Working||Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
+|THIS IS OUR FUTURE, The Nature Conservancy|Untested||[[https://www.viveport.com/apps/c3df4c7a-e1b0-40f6-9d3b-60f02300a5ad][HTC Vive Version Available on HTC Viveport Store]]|Free||
+|Thumper|Working||[[http://store.steampowered.com/app/356400/Thumper/][HTC Vive Version Available on Steam Store]]|$19.99|Yes|
+|Titan Slayer|Untested||HTC Vive Version Available on Steam Store|$12.99|Yes|
+|Toybox|Working|||Free|Yes|
+|Ultrawings|Working||HTC Vive Version Available on Steam Store|$24.99|Yes|
+|Valkyrie Blade|Working||HTC Vive Version Available on Steam Store as Valkyrie Blade VR|Free|Yes|
+|Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
+|VR Karts|Working||HTC Vive Version Available on Steam Store as VR Karts SteamVR|€14.99||
+|VR Sports Challenge|Working|||$29.99|Yes|
+|VR Tennis Online|Working|||€24.99||
+|vTime|Working|||Free||
+|VRIDEO|Working||HTC Vive Version Available on Steam Store|Free||
+|Wilson's Heart|Working|||$39.99||
+|Woofbert VR|Working|||Free||
+|Xbox Streaming App|Not Working|||Free||
+|ZR Zombie Riot|Working||HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
 
 ** Steam games
 |Name|Status|Remarks|
