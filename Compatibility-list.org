@@ -49,6 +49,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Feral Rites|Working|||€29.99||
 |First Contact|Working||The demo/tutorial for Touch|Free|Yes|
 |Fly to Kuma|Working|||€14.99||
+|From Other Suns|Untested|||$39.99||
 |Giant Cop|Unplayable||HTC Vive Version Available on Steam Store| 24.99$||
 |Henry|Working|||Free||
 |Herobound|Working|||€9.99||
