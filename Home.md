@@ -22,7 +22,7 @@ After selecting the main executable the game will be injected into and show up o
 
 ## Steam games
 
-**Launching Steam games with Revive is not supported very well, your mileage may vary.**
+**Launching Steam games with Revive is not supported very well, always prefer buying from the Oculus Store if you plan to use Revive.**
 
 Oculus games that are distributed through Steam can't be injected into. For these games you can right-click the Revive tray icon on your desktop (bottom-right area of you taskbar) and select `Patch...`. This will open a file dialog that allows you to navigate to the main executable of the game you want to play.
 
