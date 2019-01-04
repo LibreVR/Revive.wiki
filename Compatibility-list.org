@@ -63,8 +63,8 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |iOMoon|Working||works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
 |Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
 |Landfall|Working|||€29.99||
-|Lone echo|Working|||€39.99|Yes|
-|Lost|Working|||Free||
+|Lone echo|Working|not working||€39.99|Yes|
+|Lost|Working|not working||Free||
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
 |Medium|Working||Use the beta version of Revive|$29.99|Yes|
@@ -91,7 +91,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Rockband VR|Working||Microphone does not work, see issue [[https://github.com/LibreVR/Revive/issues/554][issue #554]]|$49.99|Yes|
 |Radial-G Racing Revolved|Untested||HTC Vive Version Available on Steam Store|€24.99||
 |Ripcoil|Working|||$9.99|Yes|
-|Robo Recall|Working||Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
+|Robo Recall|Working|working|Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
 |Showdown|Working|||Free||
 |Shufflepuck Cantina Deluxe|Working|||€9.99||
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
