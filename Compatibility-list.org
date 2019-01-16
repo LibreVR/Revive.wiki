@@ -65,7 +65,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
 |Landfall|Working|||€29.99||
 |Lone echo|Not Working|Not working||€39.99|Yes|
-|Lost|Working|Not working||Free||
+|Lost|Not Working|Not working||Free||
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
 |Medium|Working||Use the beta version of Revive|$29.99|Yes|
