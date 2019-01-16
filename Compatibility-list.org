@@ -27,7 +27,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bullet Train|Working|||Free|Yes|
 |Channel Island Suite|Working|||Free||
 |Chronos|Working|||€49.99||
-|Coco|Not Working|Not Working||Free||
+|Coco|Not Working|Not Working|controllers not recognised|Free||
 |Damaged Core|Working|||$29.99||
 |Darknet|Working|||€9.99||
 |Dead and Buried|Working||Use the beta version of Revive|$39.99|Yes|
@@ -64,8 +64,8 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |iOMoon|Working||works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
 |Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
 |Landfall|Working|||€29.99||
-|Lone echo|Not Working|Not working||€39.99|Yes|
-|Lost|Not Working|Not working||Free||
+|Lone echo|Unplayable|Not working|WMR controllers not recognised in Remixed or Revive|€39.99|Yes|
+|Lost|Not Working|Not working|controllers not recognised|Free||
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
 |Medium|Working||Use the beta version of Revive|$29.99|Yes|
