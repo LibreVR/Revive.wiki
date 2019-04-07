@@ -70,7 +70,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
 |Medium|Working||Use the beta version of Revive|$29.99|Yes|
-|Minecraft VR|Unplayable||Crashes shortly after showing the 360-degree environment|Free||
+|Minecraft VR|Unplayable||Exits shortly after showing the 360-degree environment|Free||
 |Mission:ISS|Working|||Free|Yes|
 |Mount Wingsuit|Working||HTC Vive Version Available on Steam Store|$20|Yes|
 |Mountain Goat Mountain|Working|||Free||
