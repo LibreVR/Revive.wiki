@@ -31,6 +31,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Damaged Core|Working|||$29.99||
 |Darknet|Working|||€9.99||
 |Dead and Buried|Working|Working|Use the beta version of Revive|$39.99|Yes|
+|Dead and Buried II|Working|||$19.99|Yes|
 |Dead Secret|Working||HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working|||Free||
 |Defense Grid 2|Unplayable||Severe main menu fov warping when moving the head. Starting any mission, image hyper zoomed, unplayable. Bringing up the menu during a mission, hyper zoom goes away- back to the crazy fov warping when moving the head, but resuming the mission causes hyper zoom again.|€29.99||
