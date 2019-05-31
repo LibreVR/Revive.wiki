@@ -39,7 +39,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dragon Front|Working||||Yes
 |Dreadhalls|Working||HTC Vive Version Available on Steam Store|€9.99||
 |Dream n°1|Working|||Free|Yes|
-|Drop Dead|Working|||$19.99|Yes|
+|Drop Dead|Working||Multiplayer unplayable|$19.99|Yes|
 |Dungeon Chess|Working|||$9.99|Yes|
 |Discovery VR|Untested||[[https://www.viveport.com/apps/2689d7dc-b893-4a54-86a4-59c9a01d729e][HTC Vive Version Available on HTC Viveport Store]]|Free||
 |Eagle Flight|Working||HTC Vive Version Available on Steam Store|$39.99||
