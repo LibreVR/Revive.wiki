@@ -116,7 +116,8 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Titan Slayer|Untested||HTC Vive Version Available on Steam Store|$12.99|Yes|
 |Toybox|Working|||Free|Yes|
 |Ultrawings|Working||HTC Vive Version Available on Steam Store|$24.99|Yes|
-|Valkyrie Blade|Working||HTC Vive Version Available on Steam Store as Valkyrie Blade VR|Free|Yes|
+|Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
+|Vader: Immortal|Working||stuttery and laggy,changing graphics settings to low in-game fixed this issue|$9.99||
 |Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
 |VR Karts|Working||HTC Vive Version Available on Steam Store as VR Karts SteamVR|€14.99||
 |VR Sports Challenge|Working|||$29.99|Yes|
