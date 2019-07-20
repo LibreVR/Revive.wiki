@@ -27,7 +27,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bullet Train|Working|||Free|Yes|
 |Channel Island Suite|Working|||Free||
 |Chronos|Working|||€49.99||
-|Coco|Not Working|Not Working|controllers not recognised|Free||
+|Coco|Working||Index controllers recognised|Free||
 |Damaged Core|Working|||$29.99||
 |Darknet|Working|||€9.99||
 |Dead and Buried|Working|Working|Use the beta version of Revive|$39.99|Yes|
