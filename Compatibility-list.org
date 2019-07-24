@@ -70,7 +70,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
 |Journey of the Gods|Partially working||Entitlement check failed, Revive 1.6.4 / shuttering in the HMD Revive 1.7.1.1|$29.99||
 |Landfall|Working|||€29.99||
-|Lone echo|Unplayable|Working||€39.99|Yes|
+|Lone echo|Working|||€39.99|Yes|
 |Lost|Not Working|Not working|controllers not recognised|Free||
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
