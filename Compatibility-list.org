@@ -129,6 +129,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |vTime|Working|||Free||
 |VRIDEO|Working||HTC Vive Version Available on Steam Store|Free||
 |Wilson's Heart|Working|||$39.99||
+|Witchblood|Working|||$7.99||
 |Woofbert VR|Working|||Free||
 |Xbox Streaming App|Not Working|||Free||
 |ZR Zombie Riot|Working||HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
