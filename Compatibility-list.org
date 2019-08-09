@@ -117,6 +117,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |THIS IS OUR FUTURE, The Nature Conservancy|Untested||[[https://www.viveport.com/apps/c3df4c7a-e1b0-40f6-9d3b-60f02300a5ad][HTC Vive Version Available on HTC Viveport Store]]|Free||
 |Thumper|Working||[[http://store.steampowered.com/app/356400/Thumper/][HTC Vive Version Available on Steam Store]]|$19.99|Yes|
 |Titan Slayer|Untested||HTC Vive Version Available on Steam Store|$12.99|Yes|
+|Touring Karts|Working|touch sensitive anto-center issues|Steam Version RELEASE DATE:9-9-2019|$19.99||
 |Toybox|Working|||Free|Yes|
 |Ultrawings|Working||HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
