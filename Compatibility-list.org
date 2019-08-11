@@ -96,6 +96,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Proton Pulse Plus|Untested||HTC Vive Version Available on Steam Store as Proton Pulse|€9.99||
 |Quill beta|Working|||$29.99|Yes|
 |Rockband VR|Working||Microphone does not work, see issue [[https://github.com/LibreVR/Revive/issues/554][issue #554]]|$49.99|Yes|
+|Raccoon Lagoon|Working||revive 1.7.3.5|$14.99|Yes|
 |Radial-G Racing Revolved|Untested||HTC Vive Version Available on Steam Store|€24.99||
 |Ripcoil|Working|||$9.99|Yes|
 |Robo Recall|Working|Working|Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
