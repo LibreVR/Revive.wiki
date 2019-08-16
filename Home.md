@@ -6,6 +6,8 @@ For installation instructions, please refer to the [ReadMe file](https://github.
 
 You can also refer to a [troubleshooting list](https://github.com/LibreVR/Revive/wiki/Troubleshooting) for the most common questions.
 
+We also have a discord server: https://discord.gg/umh2zad
+
 # Running games
 
 Make sure you have SteamVR running before following these instructions. Revive will not be active and Oculus Games will not be available in your Steam Library when SteamVR isn't running.
