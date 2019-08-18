@@ -29,7 +29,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Chronos|Working|||€49.99||
 |Coco|Working||Index controllers recognised|Free||
 |Damaged Core|Working|||$29.99||
-|Dance Central|Not Working||Starts to load in 1.7.1.1, but crashes|$29.99||
+|Dance Central|Working||Used 1.7.3.5 |$29.99||
 |Darknet|Working||HTC Vive Version Available on Steam Store|€9.99||
 |Dead and Buried|Working|Working|Use the beta version of Revive|$39.99|Yes|
 |Dead and Buried II|Working|||$19.99|Yes|
