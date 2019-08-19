@@ -35,7 +35,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dead and Buried II|Working|||$19.99|Yes|
 |Dead Secret|Working||HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working|||Free||
-|Defector|Working||Revive Beta 1.7.0.3|$19.99||
+|Defector|Working||Revive 1.8.0.6|$19.99||
 |Defense Grid 2|Unplayable||Severe main menu fov warping when moving the head. Starting any mission, image hyper zoomed, unplayable. Bringing up the menu during a mission, hyper zoom goes away- back to the crazy fov warping when moving the head, but resuming the mission causes hyper zoom again.|€29.99||
 |Disney Movies VR|Working||HTC Vive Version Available on Steam Store|Free||
 |Dragon Front|Working||||Yes
@@ -122,7 +122,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Toybox|Working|||Free|Yes|
 |Ultrawings|Working||HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
-|Vader: Immortal|Working||changing graphics settings to low in-game fixed the laggy issue|$9.99||
+|Vader: Immortal|Working||Revive 1.8.0.6|$9.99||
 |Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
 |VRChat|Not Working||HTC Vive Version Available on Steam Store|Free|Yes|
 |VR Karts|Working||HTC Vive Version Available on Steam Store as VR Karts SteamVR|€14.99||
