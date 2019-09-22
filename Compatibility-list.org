@@ -159,3 +159,4 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Red Bull Air Race The Game|NOT Working|Oculus Rift DK2 games are not supported.|
 |Visir 0.9|Working||
 |War Thunder|Working|Now Compatible with the HTC Vive  [[https://www.reddit.com/r/Vive/comments/4ndsw3/psa_how_to_launch_war_thunder_on_vive/][- please follow these instructions]]|
+|Unity|Works-Sometimes..|Hands won't work typically.
