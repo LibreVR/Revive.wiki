@@ -4,7 +4,7 @@ Newly installed games will give you an `Entitlement check failed` or `Oculus Rif
 
 The quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`. If it still fails, try rebooting your computer.
 
-If you've changed your UAC settings at any point and you still get the above error you'll need to start Steam as an Administrator before launching SteamVR.
+If you've changed your User Account Control settings at any point and you still get the above error you'll need to start Steam as an Administrator before launching SteamVR.
 
 ## I still can't get any of the Oculus Games to launch on my headset
 
