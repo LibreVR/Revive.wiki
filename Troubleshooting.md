@@ -4,6 +4,8 @@ Newly installed games will give you an `Entitlement check failed` or `Oculus Rif
 
 The quickest way to do that is through Oculus Home by going to `Settings > Beta > Restart Oculus`. If it still fails, try rebooting your computer.
 
+If you've changed your UAC settings at any point and you still get the above error you'll need to start Steam as an Administrator before launching SteamVR.
+
 ## I still can't get any of the Oculus Games to launch on my headset
 
 If you are using a virus scanner other than Windows Defender, then your virus scanner may be blocking Revive from injecting its code into the game you're trying to launch. Revive has only been tested with Windows Defender and there are [plenty of reasons to use it in favor of other virus scanners](http://robert.ocallahan.org/2017/01/disable-your-antivirus-software-except.html).
