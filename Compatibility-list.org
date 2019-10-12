@@ -20,7 +20,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |AltspaceVR |Working||Injector x64 work / HTC Vive Version Available on Steam Store|Free||
 |AirMech: Command|Working||HTC Vive Version Available on Steam Store|€39.99||
 |Anshar Wars 2|Working|||AU$14.99||
-|Asgard's Wrath|Working|For performance issues, limit graphics down to have similar experience to Oculus Rift||$39.99||
+|Asgard's Wrath|Working||For performance issues, limit graphical settings to have a similar experience to Oculus Rift|$39.99||
 |Bazaar|Untested||HTC Vive Version Available on Steam Store|€4.99||
 |BlazeRush|Working|||€9.99||
 |Boursin Sensorium Virtual Reality Experience|Working|||?||
