@@ -11,14 +11,12 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Name|Revive Status|Remixed Status|Remarks|Price|Touch|
 |----+-------------+--------------+-------|-----|-----|
 |Arktika.1|Working||Disable Async Reprojection and enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
-|NBA 2KVR Experience|Untested||HTC Vive Version Available on Steam Store|$14.99|Yes|
-|Robinson: The Journey|Working||HTC Vive Version Available on Steam Store|$39.99|No|
 |ADR1FT|Partially working||HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working||HTC Vive Version Available on Steam Store|€4.99||
 |AFFECTED - The Manor PC|Working|||$7.99|Yes|
 |Aircar|Working|||Free||
-|AltspaceVR |Working||Injector x64 work / HTC Vive Version Available on Steam Store|Free||
 |AirMech: Command|Working||HTC Vive Version Available on Steam Store|€39.99||
+|AltspaceVR |Working||Injector x64 work / HTC Vive Version Available on Steam Store|Free||
 |Anshar Wars 2|Working|||AU$14.99||
 |Asgard's Wrath|Working||For performance issues, limit graphical settings to have a similar experience to Oculus Rift|$39.99||
 |Bazaar|Untested||HTC Vive Version Available on Steam Store|€4.99||
@@ -81,6 +79,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Mount Wingsuit|Working||HTC Vive Version Available on Steam Store|$20|Yes|
 |Mountain Goat Mountain|Working|||Free||
 |Nature Treks VR|Working||HTC Vive Version Available on Steam Store|$9.99||
+|NBA 2KVR Experience|Untested||HTC Vive Version Available on Steam Store|$14.99|Yes|
 |Ocean Rift|Working|||€9.99||
 |Oculus 360 Photos|Unplayable|||Free||
 |Oculus Avatars|Working|||Free|Yes|
@@ -101,6 +100,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Radial-G Racing Revolved|Untested||HTC Vive Version Available on Steam Store|€24.99||
 |République VR|Working|||$9.99||
 |Ripcoil|Working|||$9.99|Yes|
+|Robinson: The Journey|Working||HTC Vive Version Available on Steam Store|$39.99|No|
 |Robo Recall|Working|Working|Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
 |Showdown|Working|||Free||
 |Shufflepuck Cantina Deluxe|Working|||€9.99||
