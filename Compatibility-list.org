@@ -53,7 +53,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |First Contact|Working||The demo/tutorial for Touch|Free|Yes|
 |Fly to Kuma|Working|||€14.99||
 |From Other Suns|Working|||$39.99|Yes|
-|Fugl|Not Working||Failed to initialize libOVR (Revive 1.6.4) / Black Screen (Revive Beta 1.7.0.3)|$14.99||
+|Fugl|Partially working||Screen flickering Issue...|$14.99||
 |Giant Cop|Unplayable||HTC Vive Version Available on Steam Store| 24.99$||
 |Henry|Working|||Free||
 |Herobound|Working|||€9.99||
@@ -109,6 +109,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
 |Sparc|Working||HTC Vive Version Available on Steam Store|€19.99|Yes|
 |SPHERES|Works well but crashes randomly after 3-5 mins.||Oculus from Oculus Store|$9.99|Yes|
+|Stormland|Working (stormland fix)|||$39.99||
 |SVRVIVE: The Deus Helix|Not Working||HTC Vive Version Available on HTC Viveport Store|€18.99||
 |Summer Funland|Not Working!||Supproted HTC Vive Version is available only at Steam Store| $19.99|Yes|
 |Superhot VR|Working||HTC Vive Version Available on Steam Store|$19.99|Yes|
