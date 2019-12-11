@@ -8,7 +8,7 @@ Some games may not start due to the dashboard not properly detecting their locat
 
 Newly installed games will give you an `Entitlement check failed` error until you reboot the Oculus service, quickest way to do that is through Oculus Home `Settings > Beta > Restart Oculus`.
 
-|Name|Revive Status|Remixed Status|Remarks|Price|Touch|
+|Name|Revive Status|ReviveXR Status|Remarks|Price|Touch|
 |----+-------------+--------------+-------|-----|-----|
 |Arktika.1|Working||Disable Async Reprojection and enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
 |ADR1FT|Partially working||HTC Vive Version Available on Steam Store|€19.99||
