@@ -30,7 +30,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Damaged Core|Working|||$29.99||
 |Dance Central|Working||Used 1.7.3.5 |$29.99||
 |Darknet|Working||HTC Vive Version Available on Steam Store|€9.99||
-|Dead and Buried|Working|Working|Use the beta version of Revive|$39.99|Yes|
+|Dead and Buried|Working|||$39.99|Yes|
 |Dead and Buried II|Working|||$19.99|Yes|
 |Dead Secret|Working||HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working|||Free||
@@ -103,7 +103,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |République VR|Working|||$9.99||
 |Ripcoil|Working|||$9.99|Yes|
 |Robinson: The Journey|Working||HTC Vive Version Available on Steam Store|$39.99|No|
-|Robo Recall|Working|Working|Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
+|Robo Recall|Working||Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
 |Showdown|Working|||Free||
 |Shufflepuck Cantina Deluxe|Working|||€9.99||
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
