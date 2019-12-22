@@ -14,7 +14,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |ADR1FT|Partially working||HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working||HTC Vive Version Available on Steam Store|€4.99||
 |AFFECTED - The Manor PC|Working|||$7.99|Yes|
-|Aircar|Working|||Free||
+|Aircar|Working||SteamVR version avalible|Free||
 |AirMech: Command|Working||HTC Vive Version Available on Steam Store|€39.99||
 |AltspaceVR |Working||Injector x64 work / HTC Vive Version Available on Steam Store|Free||
 |Anshar Wars 2|Working|||AU$14.99||
