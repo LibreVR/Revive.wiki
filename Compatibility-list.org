@@ -71,7 +71,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
 |Journey of the Gods|working||Revive 1.7.3|$29.99||
 |Landfall|Working|||€29.99||
-|Lone echo|Working|||€39.99|Yes|
+|Lone echo|Working||Too dark brightness fix- Edit INI file %username%\appdata\local\WKND\saved\config\WindowsNoEditor\Engine.ini  and add code [/Script/Engine.Engine] DisplayGamma=3.5 [[https://www.reddit.com/r/ValveIndex/comments/c8fmvu/vader_immortal_brightness_fix/][Reddit Brightness Fix]]|€39.99|Yes|
 |Lost|Not Working|Not working|controllers not recognised|Free||
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
