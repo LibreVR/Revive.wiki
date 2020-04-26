@@ -26,7 +26,7 @@ After selecting the main executable the game will be injected into and show up o
 
 **Launching Steam games with Revive is not supported very well, always prefer buying from the Oculus Store if you plan to use Revive.**
 
-Oculus games that are distributed through Steam can't be injected into. For these games you need to copy the DLL files from `C:\Program Files\Revive\Revive\x64` (or `C:\Program Files\Revive\Revive\x86` for Dirt Rally) to the game folder next to the main game executable.
+Oculus games that are distributed through Steam can't be injected into. For these games you need to copy the DLL files from `C:\Program Files\Revive\xinput\x64` (or `C:\Program Files\Revive\xinput\x86` for Dirt Rally) to the game folder next to the main game executable.
 
 # Controls
 
