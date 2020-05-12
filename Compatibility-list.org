@@ -26,6 +26,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Bullet Train|Working|||Free|Yes|
 |Channel Island Suite|Working|||Free||
 |Chronos|Working|||€49.99||
+|Color Space|Working|||$10||
 |Coco|Working||Index controllers recognised|Free||
 |Damaged Core|Working|||$29.99||
 |Dance Central|Working||Used 1.7.3.5 |$29.99||
