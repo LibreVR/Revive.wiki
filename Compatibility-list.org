@@ -85,7 +85,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Moss|Unplayable||LowLevelFatalError on start|||
 |Nature Treks VR|Working||HTC Vive Version Available on Steam Store|$9.99||
 |NBA 2KVR Experience|Untested||HTC Vive Version Available on Steam Store|$14.99|Yes|
-|Netflix VR|Untested||Free||
+|Netflix VR|Untested|||Free||
 |Ocean Rift|Working|||€9.99||
 |Oculus 360 Photos|Unplayable|||Free||
 |Oculus Avatars|Working|||Free|Yes|
