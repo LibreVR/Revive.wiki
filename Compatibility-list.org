@@ -77,7 +77,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Lost|Not Working|Not working|controllers not recognised|Free||
 |Lucky's Tale|Working|||Free||
 |Magnetique|Working|||Free|Yes|
-|Medium|Not working||Was working with Revive until ~August 2020|$29.99|Yes|
+|Medium|Working||July 2020 Nvidia drivers may cause crash on launch. August 2020 drivers work.|$29.99|Yes|
 |Minecraft VR|Unplayable||Exits shortly after showing the 360-degree environment|Free||
 |Mission:ISS|Working|||Free|Yes|
 |Mount Wingsuit|Working||HTC Vive Version Available on Steam Store|$20|Yes|
