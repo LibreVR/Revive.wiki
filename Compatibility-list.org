@@ -126,6 +126,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |The Foo Show - Featuring Will Smith|Untested||HTC Vive Version Available on Steam Store|Free||
 |The Rose and I|Working||HTC Vive Version Available on Steam Store|Free||
 |The Unspoken|Partially Working||Has performance issues, see [[https://github.com/LibreVR/Revive/issues/512][issue #512]]|$29.99|Yes|
+|The Walking Dead: Saints & Sinners|Not working||Crashes upon startup|$39.99||
 |THIS IS OUR FUTURE, The Nature Conservancy|Untested||[[https://www.viveport.com/apps/c3df4c7a-e1b0-40f6-9d3b-60f02300a5ad][HTC Vive Version Available on HTC Viveport Store]]|Free||
 |Thumper|Working||[[http://store.steampowered.com/app/356400/Thumper/][HTC Vive Version Available on Steam Store]]|$19.99|Yes|
 |Titan Slayer|Untested||HTC Vive Version Available on Steam Store|$12.99|Yes|
