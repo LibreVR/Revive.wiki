@@ -111,6 +111,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Robinson: The Journey|Working||HTC Vive Version Available on Steam Store|$39.99|No|
 |Robo Recall|Working||Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
 |Showdown|Working|||Free||
+|Shadow Point|Working||[[https://github.com/LibreVR/Revive/issues/1225#issuecomment-504693450][Working since Revive version 1.7.0]]|$19.99||
 |Shufflepuck Cantina Deluxe|Working|||€9.99||
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
 |Sparc|Working||HTC Vive Version Available on Steam Store|€19.99|Yes|
