@@ -116,9 +116,9 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
 |Sparc|Working||HTC Vive Version Available on Steam Store|€19.99|Yes|
 |SPHERES|Works well but crashes randomly after 3-5 mins.||Oculus from Oculus Store|$9.99|Yes|
-|Stormland|Working (stormland fix)|||$39.99||
+|Stormland|Working||[[https://github.com/LibreVR/Revive/releases/tag/1.9.2][Working since Revive version 1.9.2]]|$39.99||
 |SVRVIVE: The Deus Helix|Not Working||HTC Vive Version Available on HTC Viveport Store|€18.99||
-|Summer Funland|Not Working!||Supproted HTC Vive Version is available only at Steam Store| $19.99|Yes|
+|Summer Funland|Not Working!||Supported HTC Vive Version is available only at Steam Store| $19.99|Yes|
 |Superhot VR|Working||HTC Vive Version Available on Steam Store|$19.99|Yes|
 |SwingStar|Untested||HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
 |Technolust|Working||Available on Steam Store|€19.99||
