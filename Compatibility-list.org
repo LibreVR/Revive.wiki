@@ -76,7 +76,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Landfall|Working|||€29.99||
 |Lone echo|Working|||€39.99|Yes|
 |Lost|Not Working|Not working|controllers not recognised|Free||
-|Lucky's Tale|Working|||Free||
+|Lucky's Tale|Working|||$14.99||
 |Magnetique|Working|||Free|Yes|
 |Medium|Working||July 2020 Nvidia drivers may cause crash on launch. August 2020 drivers work.|$29.99|Yes|
 |Minecraft VR|Unplayable||Exits shortly after showing the 360-degree environment|Free||
