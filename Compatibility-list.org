@@ -123,6 +123,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Summer Funland|Not Working!||Supported HTC Vive Version is available only at Steam Store| $19.99|Yes|
 |Superhot VR|Working||HTC Vive Version Available on Steam Store|$19.99|Yes|
 |SwingStar|Untested||HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
+|Swords of Gargantua|Working|| Working with Valve Index & Index controllers. Quest 2/ Index Co-op with one copy works.
 |Technolust|Working||Available on Steam Store|€19.99||
 |The Body VR|Working||HTC Vive Version Available on Steam Store|Free||
 |The Climb|Working||Make sure you have Asynchronous Reprojection enabled.|€49.99|Yes|
