@@ -63,6 +63,8 @@ Some games have support for the Oculus Remote instead of the Oculus Touch. If so
 
 The responsibility of emulating Oculus touch controllers belongs to the OpenXR runtime you are using. In the case of WMR controllers, this runtime emulation option is in the Windows device portal.
 
+!!!TURN OFF THE DEVICE PORTAL AFTER MAKING THIS CHANGE! Do not keep your device portal exposed to a network!
+
 To access the Windows device portal and make this change, first install the WMR OpenXR dev tools from the Microsoft store.
 
 ![WMR OpenXR Dev Tools App](https://user-images.githubusercontent.com/66040948/103448579-5578b200-4c50-11eb-804c-556b4ca185df.png)
@@ -71,7 +73,7 @@ Then, enable developer settings and the Windows Device Portal in Windows setting
 
 ![Enabling The Device portal in Windows](https://user-images.githubusercontent.com/66040948/103448558-09c60880-4c50-11eb-9df8-7a66e4369203.png)
 
-Finally, access the dev portal by going to localhost:50080. After setting up the device portal, go to the OpenXR section, and select "Simulate Oculus Touch controllers" From the "Interaction Profile simulation mode" drop-down menu.
+Finally, access the dev portal by going to the [Device portal page localhost:50080](http://localhost:50080). After setting up the device portal, go to the OpenXR section, and select "Simulate Oculus Touch controllers" From the "Interaction Profile simulation mode" drop-down menu.
 
 ![Enabling Oculus Touch controller simulation](https://user-images.githubusercontent.com/66040948/103448598-a5577900-4c50-11eb-8861-f8e9dcb7be30.png)
 
