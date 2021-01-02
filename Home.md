@@ -24,7 +24,7 @@ After selecting the main executable the game will be injected into and show up o
 
 ## Standalone / Steam games (alternative)
 
-For games that don't launch or don't work when using `Inject...`, copy the following files from the Revive installation directory into the directory where the game's executable is:
+For games that don't launch when using `Inject...`, copy the following files from the Revive installation directory into the directory where the game's executable is:
 
     xinput/x64/xinput_1_3.dll
     LibRevive64.dll
