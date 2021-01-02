@@ -69,7 +69,7 @@ To access the Windows device portal and make this change, first install the WMR 
 
 ![WMR OpenXR Dev Tools App](https://user-images.githubusercontent.com/66040948/103448579-5578b200-4c50-11eb-804c-556b4ca185df.png)
 
-Then, enable developer settings and the Windows Device Portal in Windows settings
+Then, enable developer settings and the Windows Device Portal in Windows settings by toggling on developer mode and device portal (turn on remote diagnostics)
 
 ![Enabling The Device portal in Windows](https://user-images.githubusercontent.com/66040948/103448558-09c60880-4c50-11eb-9df8-7a66e4369203.png)
 
