@@ -29,11 +29,11 @@ For games that don't launch or don't work when using `Inject...`, copy the follo
     xinput/x64/xinput_1_3.dll
     LibRevive64.dll
     openvr_api64.dll
-    openvr_api.dll
 
 Note, if the game is 32 bit, then instead of the x64 version of xinput, you should use the x86 version from
 
     xinput/x86/xinput_1_3.dll
+    openvr_api.dll
 
 Also note: sometimes, a game will need `xinput_1_3.dll` to be renamed to `xinput9_1_0.dll`.
 
