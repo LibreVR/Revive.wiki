@@ -52,6 +52,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Esper 2|Working|||€9.99||
 |EVE: Valkyrie|Working||HTC Vive Version Available on Steam Store|€39.99||
 |Echo VR|Working|||Free|Yes|
+|Facebook Horizons|Unplayable||Fails at Method not allowed for third-party client|Free (In private beta)|Yes|
 |Face Your Fears 2|Working|||$19.99||
 |Farlands|Working|||Free||
 |Feral Rites|Working|||€29.99||
