@@ -74,6 +74,8 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |iOMoon|Working||works with the Steam version - use patch, not injector / HTC Vive Version Available on Steam Store|€14.99||
 |Jaunt VR|Untested||HTC Vive Version Available on Steam Store|Free||
 |Journey of the Gods|working||Revive 1.7.3|$29.99||
+|Jurassic World: Apatosaurus|Working||Game executable (jw.exe) must use the same graphics card as VR headset (Windows 10 -> Graphics Settings)|Free|
+|Jurassic World: Blue|Working||Game executable (jwb.exe) must use the same graphics card as VR headset (Windows 10 -> Graphics Settings)|Free|
 |Landfall|Working|||€29.99||
 |Lies Beneath|UNTESTED|||€29.99||
 |Lone echo|Working|||€39.99|Yes|
