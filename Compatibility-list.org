@@ -37,7 +37,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dead Secret|Working||HTC Vive Version Available on Steam Store|€14.99||
 |Dear Angelica|Working|||Free||
 |Defector|Working||Revive 1.8.0.6|$19.99||
-|Defense Grid 2|Unplayable||Severe main menu fov warping when moving the head. Starting any mission, image hyper zoomed, unplayable. Bringing up the menu during a mission, hyper zoom goes away- back to the crazy fov warping when moving the head, but resuming the mission causes hyper zoom again.|€29.99||
+|Defense Grid 2|Working||Revive Beta 2.1.1.90 Check "use OpenVR Runtime"|||
 |Disney Movies VR|Working||HTC Vive Version Available on Steam Store|Free||
 |Down The Rabbit Hole|Working|||$19.99||
 |Dragon Front|Working||||Yes
