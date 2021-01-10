@@ -141,6 +141,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Titan Slayer|Untested||HTC Vive Version Available on Steam Store|$12.99|Yes|
 |Touring Karts|Working||Steam Version Release Day 9-9-2019|$19.99|Yes|
 |Toybox|Working|||Free|Yes|
+|Traveling While Black|Not Working||Starts on main display but not HMD|Free| |
 |Ultrawings|Working||HTC Vive Version Available on Steam Store|$24.99|Yes|
 |Viral Ex|Working||HTC Vive Version Available on Steam Store|$9.99|Yes|
 |Vader: Immortal|Working||Too dark brightness fix- Edit INI file %username%\appdata\local\WKND\saved\config\WindowsNoEditor\Engine.ini  and add code [/Script/Engine.Engine] DisplayGamma=3.5  [[https://www.reddit.com/r/ValveIndex/comments/c8fmvu/vader_immortal_brightness_fix/][Reddit Brightness Fix]]|$9.99||
