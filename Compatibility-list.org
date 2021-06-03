@@ -153,6 +153,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |vTime|Working|||Free||
 |VRIDEO|Working||HTC Vive Version Available on Steam Store|Free||
 |Wands|Not Working|||$19.99||
+|Warhammer 40,000: Battle Sister|||Rift version added [[https://www.oculus.com/experiences/quest/developer-post/513134676488668/][June 3rd 2021]]|€29.99|Yes|
 |Wilson's Heart|Working|||$39.99||
 |Witchblood|Working|||$7.99||
 |Woofbert VR|Working|||Free||
