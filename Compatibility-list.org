@@ -82,7 +82,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Lost|Not Working|Not working|controllers not recognised|Free||
 |Lucky's Tale|Working|||$14.99||
 |Magnetique|Working|||Free|Yes|
-|Medium|Working||July 2020 Nvidia drivers may cause crash on launch. August 2020 drivers work.|$29.99|Yes|
+|Medium|Working|Not Working|July 2020 Nvidia drivers may cause crash on launch. August 2020 drivers work.|$29.99|Yes|
 |Minecraft VR|Unplayable||Exits shortly after showing the 360-degree environment|Free||
 |Mission:ISS|Working|||Free|Yes|
 |Mount Wingsuit|Working||HTC Vive Version Available on Steam Store|$20|Yes|
@@ -108,7 +108,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Pro Fishing Challenge VR|Working|||Free|Yes|
 |Prosense|Untested||[[https://www.viveport.com/apps/d0087e3e-64df-4680-b73c-34155cf7a4b0][HTC Vive Version Available on HTC Viveport Store]]|Free||
 |Proton Pulse Plus|Untested||HTC Vive Version Available on Steam Store as Proton Pulse|€9.99||
-|Quill beta|Working|||$29.99|Yes|
+|Quill beta|Working|Not Working||$29.99|Yes|
 |Rockband VR|Working||Microphone does not work, see issue [[https://github.com/LibreVR/Revive/issues/554][issue #554]]|$49.99|Yes|
 |Raccoon Lagoon|Working||revive 1.7.3.5|$14.99|Yes|
 |Radial-G Racing Revolved|Untested||HTC Vive Version Available on Steam Store|€24.99||
