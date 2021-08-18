@@ -28,7 +28,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Chronos|Working|||€49.99||
 |Color Space|Working|||$10||
 |Coco|Working||Index controllers recognised|Free||
-|Condor Soaring 2|Partially Working||Works on 1.9.2 - https://www.condorsoaring.com/|€49.99||
 |Cook-Out|Partially working||Works on 1.9.1. On 2.1.1 game does not launch via dashboard. Injection works in 2.1.1, but controllers not recognized. [[https://github.com/LibreVR/Revive/issues/1638][Issue #1638]]|$19.99||
 |Damaged Core|Working|||$29.99||
 |Dance Central|Working||Used 1.7.3.5 |$29.99||
@@ -179,6 +178,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |----+------+-------|
 |Ark: Survival Evolved|Partially Working|Use Revive injector on ShooterGame.exe. Activate HMD in options.|
 |Blocks_Leap Motion|Working|Use Revive injector in oculus 1.3 build folder on "Blocks.exe" executable|
+|Condor Soaring 2|Partially Working||Works on 1.9.2 - https://www.condorsoaring.com/|€49.99||
 |I Expect You to Die|Working|[[http://store.steampowered.com/app/587430/I_Expect_You_To_Die/][HTC Vive Version Available on Steam Store]]|
 |Nanai|Working||
 |NewRetroArcade-4.0.0|Unplayable|Has broken OpenVR support, doesn't use the Oculus SDK when SteamVR is running. Working for some people if Vive is changed to developer preset "Standing Scale." / [[http://store.steampowered.com/app/465780/New_Retro_Arcade_Neon/][HTC Vive Version Available on Steam Store as New Retro Arcade: Neon]]|
