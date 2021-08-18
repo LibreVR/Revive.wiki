@@ -28,7 +28,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Chronos|Working|||€49.99||
 |Color Space|Working|||$10||
 |Coco|Working||Index controllers recognised|Free||
-|Condor Soaring 2|Partially Working||Works on 1.9.1 - https://www.condorsoaring.com/|€49.99||
+|Condor Soaring 2|Partially Working||Works on 1.9.2 - https://www.condorsoaring.com/|€49.99||
 |Cook-Out|Partially working||Works on 1.9.1. On 2.1.1 game does not launch via dashboard. Injection works in 2.1.1, but controllers not recognized. [[https://github.com/LibreVR/Revive/issues/1638][Issue #1638]]|$19.99||
 |Damaged Core|Working|||$29.99||
 |Dance Central|Working||Used 1.7.3.5 |$29.99||
