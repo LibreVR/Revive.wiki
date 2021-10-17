@@ -120,6 +120,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Showdown|Working|||Free||
 |Shufflepuck Cantina Deluxe|Working|||€9.99||
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
+|Space Explorers|Working||Press center button to select play|Free, DLC||
 |Spaceteam VR|Unplayable||Sound only on 1.9.1, on 2.1.1 it crashes with fatal error on launch. [[https://github.com/LibreVR/Revive/issues/1639][Issue #1639]]|$19.99||
 |Sparc|Working||HTC Vive Version Available on Steam Store|€19.99|Yes|
 |SPHERES|Works well but crashes randomly after 3-5 mins.||Oculus from Oculus Store|$9.99|Yes|
