@@ -10,7 +10,6 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 
 |Name|Revive Status|ReviveXR Status|Remarks|Price|Touch|
 |----+-------------+--------------+-------|-----|-----|
-|Arktika.1|Working||Disable Async Reprojection and enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
 |ADR1FT|Partially working||HTC Vive Version Available on Steam Store|€19.99||
 |Adventure Time: Magic Man's Head Games|Working||HTC Vive Version Available on Steam Store|€4.99||
 |AFFECTED - The Manor PC|Working|||$7.99|Yes|
@@ -18,6 +17,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |AirMech: Command|Working||HTC Vive Version Available on Steam Store|€39.99||
 |AltspaceVR |Working||Injector x64 work / HTC Vive Version Available on Steam Store|Free||
 |Anshar Wars 2|Working|||AU$14.99||
+|Arktika.1|Working||Disable Async Reprojection and enable Always-On Reprojection to get performance equivalent to the Oculus Rift.|$29.99|Yes|
 |Asgard's Wrath|Working||For performance issues, limit graphical settings to have a similar experience to Oculus Rift|$39.99||
 |Bazaar|Untested||HTC Vive Version Available on Steam Store|€4.99||
 |BlazeRush|Working|||€9.99||
@@ -160,7 +160,8 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Witchblood|Working|||$7.99||
 |Woofbert VR|Working|||Free||
 |Xing the land beyound|Working|||€19.99||
-|Xbox Streaming App|Not Working|||Free||
+|Xbox Streaming App|Not Working|Not Working||Free||
+|Zombieland VR: Headshot Fever|Not Working|https://www.zombielandvrgame.com/|||Yes|
 |ZR Zombie Riot|Working||HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
 
 ** Steam games
