@@ -161,7 +161,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Woofbert VR|Working|||Free||
 |Xing the land beyound|Working|||€19.99||
 |Xbox Streaming App|Not Working|||Free||
-|Zombieland VR: Headshot Fever|Not Working|Not Working|https://www.zombielandvrgame.com/|||Yes|
+|Zombieland VR: Headshot Fever|Not Working|Not Working|https://www.zombielandvrgame.com/||Yes|
 |ZR Zombie Riot|Working||HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
 
 ** Steam games
