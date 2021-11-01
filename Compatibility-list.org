@@ -58,6 +58,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Feral Rites|Working|||€29.99||
 |First Contact|Working||The demo/tutorial for Touch|Free|Yes|
 |Fly to Kuma|Working|||€14.99||
+|Floor Plan 2|Not Working||I emailed support and they sent me a Steam key||Yes|
 |From Other Suns|Working|||$39.99|Yes|
 |Fugl|Partially working||Screen flickering Issue...|$14.99||
 |Giant Cop|Unplayable||HTC Vive Version Available on Steam Store| 24.99$||
