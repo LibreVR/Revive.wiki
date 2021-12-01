@@ -38,6 +38,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Dear Angelica|Working|||Free||
 |Defector|Working||Revive 1.8.0.6|$19.99||
 |Defense Grid 2|Working||Revive Beta 2.1.1.90 Check "use OpenVR Runtime"|||
+|Dementia First Hand|Working||Revive 1.9.2|Free||
 |Disney Movies VR|Working||HTC Vive Version Available on Steam Store|Free||
 |Down The Rabbit Hole|Working|||$19.99||
 |Dragon Front|Working||||Yes
