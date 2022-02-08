@@ -106,7 +106,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Path of the Warrior|Working|||$19.99|Yes|
 |Please Don't Touch Anything 3D|Working||HTC Vive Version Available on Steam Store|€14.99||
 |P.O.L.L.E.N.|Unplayable||[[http://store.steampowered.com/app/393750/POLLEN/][HTC Vive Version Available on Steam Store]]|||
-|Phantom: Covert Ops|UNTESTED|||$29.99|
+|Phantom: Covert Ops|Working|||$29.99|
 |Pinball FX2 VR|Working||New tables cannot be purchased in game / HTC Vive Version Now Available on Steam Store|€14.99||
 |Pistol Whip|Partially Working||Enemy's bullet do not cause any damage / HTC Vive Version Now Available on Steam Store|||
 |Pool Nation FX Lite|Partially working||Scale too small, automatic camera changes: does not play well.|||
