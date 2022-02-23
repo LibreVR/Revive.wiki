@@ -165,6 +165,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Woofbert VR|Working|||Free||
 |Xing the land beyound|Working|||€19.99||
 |Xbox Streaming App|Not Working|||Free||
+|Zenith|Working*||Requires a [[https://github.com/LibreVR/Revive/issues/1751#issuecomment-1029180501][workaround]] each time SteamVR is started. After launching SteamVR, close revive from the task bar, re-open it, then enable "Use OpenVR runtime".|$29.99||
 |Zombieland VR: Headshot Fever|Not Working|Not Working|https://www.zombielandvrgame.com/||Yes|
 |ZR Zombie Riot|Working||HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
 
