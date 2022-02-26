@@ -92,7 +92,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Mount Wingsuit|Working||HTC Vive Version Available on Steam Store|$20|Yes|
 |Mountain Goat Mountain|Working|||Free||
 |Moss|Unplayable||LowLevelFatalError on start|||
-|Multiverse|Not working|||||
+|Multiverse|Working|||||
 |Nature Treks VR|Working||HTC Vive Version Available on Steam Store|$9.99||
 |NBA 2KVR Experience|Untested||HTC Vive Version Available on Steam Store|$14.99|Yes|
 |Netflix VR|Untested|||Free||
