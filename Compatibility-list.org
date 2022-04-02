@@ -123,7 +123,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Robo Recall|Working||Working since Revive version 1.0.6. Can also be played using [[https://github.com/LibreVR/RoboRevive/releases][Robo Revive]] |$29.99|Yes|
 |Shadow Point|Working||[[https://github.com/LibreVR/Revive/issues/1225#issuecomment-504693450][Working since Revive version 1.7.0]]|$19.99||
 |Showdown|Working|||Free||
-|Shufflepuck Cantina Deluxe|Partially working||No Sound. Broke with Revive 2.0.0. [[https://github.com/LibreVR/Revive/issues/1763][Issue #1763]]|€9.99||
+|Shufflepuck Cantina Deluxe|Partially working||Fails to launch with Revive 2.0.0 onwards. [[https://github.com/LibreVR/Revive/issues/1763][Issue #1763]]|€9.99||
 |Smashing the Battle|Working||HTC Vive Version Available on Steam Store as Smashing The Battle VR|€19.99||
 |Space Explorers|Working||Press center button to select play|Free, DLC||
 |Spaceteam VR|Unplayable||Sound only on 1.9.1, on 2.1.1 it crashes with fatal error on launch. [[https://github.com/LibreVR/Revive/issues/1639][Issue #1639]]|$19.99||
