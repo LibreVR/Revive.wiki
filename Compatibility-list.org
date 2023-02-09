@@ -135,7 +135,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Superhot VR|Working||HTC Vive Version Available on Steam Store|$19.99|Yes|
 |SwingStar|Untested||HTC Vive Version Available on Steam Store as SwingStar VR|€4.99||
 |Swords of Gargantua|Working|| Working with Valve Index & Index controllers. Quest 2/ Index Co-op with one copy works.
-|Technolust|Working||Available on Steam Store|€19.99||
+|Technolust|Working||Was available on Steam for a time, but was pulled by the developer years ago. Now it's back to being an Oculus PC exclusive.|€19.99||
 |The Body VR|Working||HTC Vive Version Available on Steam Store|Free||
 |The Climb|Working||Make sure you have Asynchronous Reprojection enabled.|€49.99|Yes|
 |The Foo Show - Featuring Will Smith|Untested||HTC Vive Version Available on Steam Store|Free||
