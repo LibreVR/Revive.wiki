@@ -22,24 +22,6 @@ For games that haven't been downloaded from Oculus Home you can right-click the 
 
 After selecting the main executable the game will be injected into and show up on your headset.
 
-## Standalone / Steam games (alternative)
-
-For games that don't launch when using `Inject...`, copy the following files from the Revive installation directory into the directory where the game's executable is:
-
-    xinput/x64/xinput_1_3.dll
-    LibRevive64.dll
-    openvr_api64.dll
-
-Note, if the game is 32 bit, then instead of the x64 version of xinput, you should use the x86 version from
-
-    xinput/x86/xinput_1_3.dll
-    LibRevive32.dll
-    openvr_api32.dll
-
-Also note: sometimes, a game will need `xinput_1_3.dll` to be renamed to `xinput9_1_0.dll`.
-
-A good way to figure out which version the game needs is to look which files are already present. If `xinput_1_3.dll` is already present, or if there is no file, usually just keep `xinput_1_3.dll`. If `xinput9_1_0.dll` is present, it will need `xinput9_1_0.dll`. If both are present, I have no idea.
-
 # Controls
 
 ## Xbox Controller
