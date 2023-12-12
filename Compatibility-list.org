@@ -168,6 +168,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Zenith|Working*||Requires a [[https://github.com/LibreVR/Revive/issues/1751#issuecomment-1029180501][workaround]] each time SteamVR is started. After launching SteamVR, close revive from the task bar, re-open it, then enable "Use OpenVR runtime".|$29.99||
 |Zombieland VR: Headshot Fever|Not Working|Not Working|https://www.zombielandvrgame.com/||Yes|
 |ZR Zombie Riot|Working||HTC Vive Version Available on Steam Store as Zombie Riot|$19.99|Yes|
+|First Person Tennis|Unplayable||pico version Available on Steam Store|22.9$||
 
 ** Steam games
 |Name|Status|Remarks|
