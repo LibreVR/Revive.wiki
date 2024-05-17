@@ -64,6 +64,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |From Other Suns|Working|||$39.99|Yes|
 |Fugl|Partially working||Screen flickering Issue...|$14.99||
 |Giant Cop|Unplayable||HTC Vive Version Available on Steam Store| 24.99$||
+|Gorilla Tag| Unplayable||
 |Henry|Working|||Free||
 |Herobound|Working|||€9.99||
 |Heroes of the Seven Seas|Working||HTC Vive Version Available on Steam Store|$6.99|Yes|
