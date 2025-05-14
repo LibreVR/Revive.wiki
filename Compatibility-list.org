@@ -21,6 +21,7 @@ Newly installed games will give you an `Entitlement check failed` error until yo
 |Asgard's Wrath|Working||For performance issues, limit graphical settings to have a similar experience to Oculus Rift|$39.99||
 |Bazaar|Untested||HTC Vive Version Available on Steam Store|€4.99||
 |BlazeRush|Working|||€9.99||
+|Bonelab|Untested|||€39.99|
 |Boursin Sensorium Virtual Reality Experience|Working|||?||
 |Brass Tactics: Arena|Working||Tested on the closed beta version. Seems fully functional. Does stutter a bit with large numbers of units on my 4790k GTX980 System.|Free|Yes|
 |Bullet Train|Working|||Free|Yes|
