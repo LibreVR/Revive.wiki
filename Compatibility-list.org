@@ -1,6 +1,6 @@
 This is a community-compiled compatibility list, not an official list of supported games. Your mileage may vary.
 
-Note that Revive may be compatible with more titles than the ones listed here. Feel free to [[https://github.com/LibreVR/Revive/wiki/Compatibility-list/_edit][edit this page]] and add your own results.
+Note that Revive may be compatible with more titles than the ones listed here.
 
 ** Oculus Home
 
